@@ -1,0 +1,1099 @@
+﻿objectid,geography_name,metric_name,year,metric_value,source,geography,Shape__Area,Shape__Length
+1,Central,percent_of_population_in_poverty,2024,10.26443802,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+2,Central,percent_of_adult_population_without_bachelors_degree,2024,20.5518562,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+3,Central,unemployment_rate_in_population_16_and_older,2024,3.72541938,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+4,Central,percent_of_population_age_65_or_older,2024,15.28772237,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+5,Central,percent_of_population_without_health_insurance,2024,2.82259809,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+6,Central,percent_of_population_with_a_disability,2024,9.70930484,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+7,Central,percent_of_population_identifying_as_nh_white,2024,66.99866772,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+8,Central,percent_of_population_identifying_as_nh_black,2024,10.20226416,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+9,Central,percent_of_population_identifying_as_nh_asian_pi,2024,10.67817984,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+10,Central,percent_of_population_identifying_as_nh_multiracial,2024,4.81045305,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+11,Central,percent_of_population_identifying_as_hispanic,2024,6.61793518,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+12,Central Northeast,percent_of_population_in_poverty,2024,18.81047654,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+13,Central Northeast,percent_of_adult_population_without_bachelors_degree,2024,75.12921487,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+14,Central Northeast,unemployment_rate_in_population_16_and_older,2024,5.1172497,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+15,Central Northeast,percent_of_population_age_65_or_older,2024,17.62461245,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+16,Central Northeast,percent_of_population_without_health_insurance,2024,11.72716635,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+17,Central Northeast,percent_of_population_with_a_disability,2024,17.16912164,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+18,Central Northeast,percent_of_population_identifying_as_nh_white,2024,41.35106129,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+19,Central Northeast,percent_of_population_identifying_as_nh_black,2024,17.75578345,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+20,Central Northeast,percent_of_population_identifying_as_nh_asian_pi,2024,15.16336752,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+21,Central Northeast,percent_of_population_identifying_as_nh_multiracial,2024,4.9344145,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+22,Central Northeast,percent_of_population_identifying_as_hispanic,2024,18.62747436,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+23,Lower Far Northeast,percent_of_population_in_poverty,2024,9.72018711,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+24,Lower Far Northeast,percent_of_adult_population_without_bachelors_degree,2024,71.48486512,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+25,Lower Far Northeast,unemployment_rate_in_population_16_and_older,2024,5.00158814,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+26,Lower Far Northeast,percent_of_population_age_65_or_older,2024,17.17796551,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+27,Lower Far Northeast,percent_of_population_without_health_insurance,2024,4.41570465,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+28,Lower Far Northeast,percent_of_population_with_a_disability,2024,14.23882397,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+29,Lower Far Northeast,percent_of_population_identifying_as_nh_white,2024,68.1449417,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+30,Lower Far Northeast,percent_of_population_identifying_as_nh_black,2024,9.03302381,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+31,Lower Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2024,5.88563848,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+32,Lower Far Northeast,percent_of_population_identifying_as_nh_multiracial,2024,3.483907,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+33,Lower Far Northeast,percent_of_population_identifying_as_hispanic,2024,12.93583746,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+34,Lower North,percent_of_population_in_poverty,2024,34.24872824,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+35,Lower North,percent_of_adult_population_without_bachelors_degree,2024,69.02133338,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+36,Lower North,unemployment_rate_in_population_16_and_older,2024,12.09690352,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+37,Lower North,percent_of_population_age_65_or_older,2024,10.54812601,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+38,Lower North,percent_of_population_without_health_insurance,2024,7.05847953,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+39,Lower North,percent_of_population_with_a_disability,2024,19.60623782,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+40,Lower North,percent_of_population_identifying_as_nh_white,2024,21.47570893,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+41,Lower North,percent_of_population_identifying_as_nh_black,2024,52.83573688,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+42,Lower North,percent_of_population_identifying_as_nh_asian_pi,2024,5.75881679,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+43,Lower North,percent_of_population_identifying_as_nh_multiracial,2024,3.83338833,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+44,Lower North,percent_of_population_identifying_as_hispanic,2024,15.36654956,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+45,Lower Northeast,percent_of_population_in_poverty,2024,26.09021149,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+46,Lower Northeast,percent_of_adult_population_without_bachelors_degree,2024,84.4563157,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+47,Lower Northeast,unemployment_rate_in_population_16_and_older,2024,12.41783502,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+48,Lower Northeast,percent_of_population_age_65_or_older,2024,10.83384113,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+49,Lower Northeast,percent_of_population_without_health_insurance,2024,9.22851322,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+50,Lower Northeast,percent_of_population_with_a_disability,2024,19.0199687,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+51,Lower Northeast,percent_of_population_identifying_as_nh_white,2024,15.07872545,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+52,Lower Northeast,percent_of_population_identifying_as_nh_black,2024,38.62952843,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+53,Lower Northeast,percent_of_population_identifying_as_nh_asian_pi,2024,8.14970613,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+54,Lower Northeast,percent_of_population_identifying_as_nh_multiracial,2024,3.88123366,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+55,Lower Northeast,percent_of_population_identifying_as_hispanic,2024,32.69219429,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+56,Lower Northwest,percent_of_population_in_poverty,2024,7.99674914,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+57,Lower Northwest,percent_of_adult_population_without_bachelors_degree,2024,39.12786156,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+58,Lower Northwest,unemployment_rate_in_population_16_and_older,2024,5.32864639,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+59,Lower Northwest,percent_of_population_age_65_or_older,2024,15.3112505,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+60,Lower Northwest,percent_of_population_without_health_insurance,2024,3.52311006,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+61,Lower Northwest,percent_of_population_with_a_disability,2024,13.07268945,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+62,Lower Northwest,percent_of_population_identifying_as_nh_white,2024,70.28722351,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+63,Lower Northwest,percent_of_population_identifying_as_nh_black,2024,13.30472103,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+64,Lower Northwest,percent_of_population_identifying_as_nh_asian_pi,2024,3.5086754,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+65,Lower Northwest,percent_of_population_identifying_as_nh_multiracial,2024,4.21481237,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+66,Lower Northwest,percent_of_population_identifying_as_hispanic,2024,7.73816074,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+67,Lower South,percent_of_population_in_poverty,2024,8.80916288,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+68,Lower South,percent_of_adult_population_without_bachelors_degree,2024,59.03390618,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+69,Lower South,unemployment_rate_in_population_16_and_older,2024,3.4,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+70,Lower South,percent_of_population_age_65_or_older,2024,20.04360953,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+71,Lower South,percent_of_population_without_health_insurance,2024,0.53890199,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+72,Lower South,percent_of_population_with_a_disability,2024,16.9754126,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+73,Lower South,percent_of_population_identifying_as_nh_white,2024,83.83092922,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+74,Lower South,percent_of_population_identifying_as_nh_black,2024,6.44079168,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+75,Lower South,percent_of_population_identifying_as_nh_asian_pi,2024,5.7195572,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+76,Lower South,percent_of_population_identifying_as_nh_multiracial,2024,0,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+77,Lower South,percent_of_population_identifying_as_hispanic,2024,4.00872191,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+78,Lower Southwest,percent_of_population_in_poverty,2024,25.44385914,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+79,Lower Southwest,percent_of_adult_population_without_bachelors_degree,2024,83.18922035,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+80,Lower Southwest,unemployment_rate_in_population_16_and_older,2024,14.12365852,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+81,Lower Southwest,percent_of_population_age_65_or_older,2024,12.58948288,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+82,Lower Southwest,percent_of_population_without_health_insurance,2024,7.90854755,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+83,Lower Southwest,percent_of_population_with_a_disability,2024,15.3335925,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+84,Lower Southwest,percent_of_population_identifying_as_nh_white,2024,6.00111626,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+85,Lower Southwest,percent_of_population_identifying_as_nh_black,2024,77.0729695,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+86,Lower Southwest,percent_of_population_identifying_as_nh_asian_pi,2024,6.2170885,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+87,Lower Southwest,percent_of_population_identifying_as_nh_multiracial,2024,4.09861923,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+88,Lower Southwest,percent_of_population_identifying_as_hispanic,2024,5.74631755,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+89,North,percent_of_population_in_poverty,2024,36.4843744,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+90,North,percent_of_adult_population_without_bachelors_degree,2024,89.5818518,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+91,North,unemployment_rate_in_population_16_and_older,2024,13.42895847,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+92,North,percent_of_population_age_65_or_older,2024,14.03095129,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+93,North,percent_of_population_without_health_insurance,2024,10.15977337,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+94,North,percent_of_population_with_a_disability,2024,29.35372993,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+95,North,percent_of_population_identifying_as_nh_white,2024,5.87939359,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+96,North,percent_of_population_identifying_as_nh_black,2024,40.34555516,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+97,North,percent_of_population_identifying_as_nh_asian_pi,2024,2.9547144,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+98,North,percent_of_population_identifying_as_nh_multiracial,2024,1.50025905,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+99,North,percent_of_population_identifying_as_hispanic,2024,49.07604166,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+100,North Delaware,percent_of_population_in_poverty,2024,23.25792044,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+101,North Delaware,percent_of_adult_population_without_bachelors_degree,2024,80.10514411,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+102,North Delaware,unemployment_rate_in_population_16_and_older,2024,12.02859918,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+103,North Delaware,percent_of_population_age_65_or_older,2024,14.02481926,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+104,North Delaware,percent_of_population_without_health_insurance,2024,9.48897568,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+105,North Delaware,percent_of_population_with_a_disability,2024,17.28762424,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+106,North Delaware,percent_of_population_identifying_as_nh_white,2024,37.02495182,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+107,North Delaware,percent_of_population_identifying_as_nh_black,2024,19.3996064,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+108,North Delaware,percent_of_population_identifying_as_nh_asian_pi,2024,11.42053044,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+109,North Delaware,percent_of_population_identifying_as_nh_multiracial,2024,5.03013185,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+110,North Delaware,percent_of_population_identifying_as_hispanic,2024,24.4032263,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+111,River Wards,percent_of_population_in_poverty,2024,18.7753459,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+112,River Wards,percent_of_adult_population_without_bachelors_degree,2024,57.36534054,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+113,River Wards,unemployment_rate_in_population_16_and_older,2024,5.24166023,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+114,River Wards,percent_of_population_age_65_or_older,2024,10.22268409,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+115,River Wards,percent_of_population_without_health_insurance,2024,7.36746594,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+116,River Wards,percent_of_population_with_a_disability,2024,20.13298031,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+117,River Wards,percent_of_population_identifying_as_nh_white,2024,57.93942993,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+118,River Wards,percent_of_population_identifying_as_nh_black,2024,9.68527316,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+119,River Wards,percent_of_population_identifying_as_nh_asian_pi,2024,2.92309976,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+120,River Wards,percent_of_population_identifying_as_nh_multiracial,2024,6.20397862,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+121,River Wards,percent_of_population_identifying_as_hispanic,2024,22.35154394,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+122,South,percent_of_population_in_poverty,2024,16.65668564,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+123,South,percent_of_adult_population_without_bachelors_degree,2024,54.84651932,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+124,South,unemployment_rate_in_population_16_and_older,2024,6.88696231,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+125,South,percent_of_population_age_65_or_older,2024,13.33444076,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+126,South,percent_of_population_without_health_insurance,2024,8.54390386,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+127,South,percent_of_population_with_a_disability,2024,14.24463263,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+128,South,percent_of_population_identifying_as_nh_white,2024,49.17207167,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+129,South,percent_of_population_identifying_as_nh_black,2024,17.5371303,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+130,South,percent_of_population_identifying_as_nh_asian_pi,2024,15.7989716,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+131,South,percent_of_population_identifying_as_nh_multiracial,2024,4.62024026,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+132,South,percent_of_population_identifying_as_hispanic,2024,12.28716617,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+133,University Southwest,percent_of_population_in_poverty,2024,26.84566734,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+134,University Southwest,percent_of_adult_population_without_bachelors_degree,2024,52.72290096,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+135,University Southwest,unemployment_rate_in_population_16_and_older,2024,8.26118777,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+136,University Southwest,percent_of_population_age_65_or_older,2024,8.02944618,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+137,University Southwest,percent_of_population_without_health_insurance,2024,6.28708744,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+138,University Southwest,percent_of_population_with_a_disability,2024,13.86763768,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+139,University Southwest,percent_of_population_identifying_as_nh_white,2024,32.43832878,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+140,University Southwest,percent_of_population_identifying_as_nh_black,2024,43.13206903,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+141,University Southwest,percent_of_population_identifying_as_nh_asian_pi,2024,11.31410881,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+142,University Southwest,percent_of_population_identifying_as_nh_multiracial,2024,6.4486642,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+143,University Southwest,percent_of_population_identifying_as_hispanic,2024,5.80270086,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+144,Upper Far Northeast,percent_of_population_in_poverty,2024,12.68927967,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+145,Upper Far Northeast,percent_of_adult_population_without_bachelors_degree,2024,63.42070242,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+146,Upper Far Northeast,unemployment_rate_in_population_16_and_older,2024,5.24222359,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+147,Upper Far Northeast,percent_of_population_age_65_or_older,2024,24.57371971,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+148,Upper Far Northeast,percent_of_population_without_health_insurance,2024,5.91046093,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+149,Upper Far Northeast,percent_of_population_with_a_disability,2024,15.98617952,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+150,Upper Far Northeast,percent_of_population_identifying_as_nh_white,2024,61.81426049,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+151,Upper Far Northeast,percent_of_population_identifying_as_nh_black,2024,7.50369105,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+152,Upper Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2024,20.51645775,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+153,Upper Far Northeast,percent_of_population_identifying_as_nh_multiracial,2024,3.26983759,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+154,Upper Far Northeast,percent_of_population_identifying_as_hispanic,2024,6.02148047,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+155,Upper North,percent_of_population_in_poverty,2024,19.96893458,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+156,Upper North,percent_of_adult_population_without_bachelors_degree,2024,79.76414909,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+157,Upper North,unemployment_rate_in_population_16_and_older,2024,9.70634502,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+158,Upper North,percent_of_population_age_65_or_older,2024,18.38930929,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+159,Upper North,percent_of_population_without_health_insurance,2024,8.09714106,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+160,Upper North,percent_of_population_with_a_disability,2024,18.22660773,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+161,Upper North,percent_of_population_identifying_as_nh_white,2024,4.70988087,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+162,Upper North,percent_of_population_identifying_as_nh_black,2024,75.15989075,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+163,Upper North,percent_of_population_identifying_as_nh_asian_pi,2024,5.32628611,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+164,Upper North,percent_of_population_identifying_as_nh_multiracial,2024,2.76054189,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+165,Upper North,percent_of_population_identifying_as_hispanic,2024,11.35888407,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+166,Upper Northwest,percent_of_population_in_poverty,2024,17.48295309,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+167,Upper Northwest,percent_of_adult_population_without_bachelors_degree,2024,53.99813317,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+168,Upper Northwest,unemployment_rate_in_population_16_and_older,2024,9.24792648,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+169,Upper Northwest,percent_of_population_age_65_or_older,2024,17.40024368,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+170,Upper Northwest,percent_of_population_without_health_insurance,2024,4.53303541,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+171,Upper Northwest,percent_of_population_with_a_disability,2024,16.71847173,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+172,Upper Northwest,percent_of_population_identifying_as_nh_white,2024,28.1993821,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+173,Upper Northwest,percent_of_population_identifying_as_nh_black,2024,59.64274836,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+174,Upper Northwest,percent_of_population_identifying_as_nh_asian_pi,2024,1.45663809,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+175,Upper Northwest,percent_of_population_identifying_as_nh_multiracial,2024,5.05417519,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+176,Upper Northwest,percent_of_population_identifying_as_hispanic,2024,5.03350594,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+177,West,percent_of_population_in_poverty,2024,29.33668225,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+178,West,percent_of_adult_population_without_bachelors_degree,2024,79.1497645,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+179,West,unemployment_rate_in_population_16_and_older,2024,9.90217663,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+180,West,percent_of_population_age_65_or_older,2024,14.18307798,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+181,West,percent_of_population_without_health_insurance,2024,6.17144081,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+182,West,percent_of_population_with_a_disability,2024,18.51432242,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+183,West,percent_of_population_identifying_as_nh_white,2024,6.00063471,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+184,West,percent_of_population_identifying_as_nh_black,2024,86.24182373,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+185,West,percent_of_population_identifying_as_nh_asian_pi,2024,1.65464835,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+186,West,percent_of_population_identifying_as_nh_multiracial,2024,3.27667977,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+187,West,percent_of_population_identifying_as_hispanic,2024,2.15359932,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+188,West Park,percent_of_population_in_poverty,2024,19.79883273,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+189,West Park,percent_of_adult_population_without_bachelors_degree,2024,65.46101194,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+190,West Park,unemployment_rate_in_population_16_and_older,2024,8.14314648,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+191,West Park,percent_of_population_age_65_or_older,2024,17.01410677,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+192,West Park,percent_of_population_without_health_insurance,2024,4.5078675,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+193,West Park,percent_of_population_with_a_disability,2024,20.24996456,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+194,West Park,percent_of_population_identifying_as_nh_white,2024,14.75051709,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+195,West Park,percent_of_population_identifying_as_nh_black,2024,71.16828186,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+196,West Park,percent_of_population_identifying_as_nh_asian_pi,2024,3.83694718,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+197,West Park,percent_of_population_identifying_as_nh_multiracial,2024,4.16463315,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+198,West Park,percent_of_population_identifying_as_hispanic,2024,5.80538706,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+199,Central,percent_of_population_identifying_as_hispanic,2020,6.29097659,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+200,Central,percent_of_population_identifying_as_nh_asian_pi,2020,11.50701704,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+201,Central,percent_of_population_identifying_as_nh_black,2020,10.35374812,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+202,Central,percent_of_population_identifying_as_nh_multiracial,2020,4.06606282,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+203,Central,percent_of_population_identifying_as_nh_white,2020,67.06666842,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+204,Central Northeast,percent_of_population_identifying_as_hispanic,2020,16.08339975,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+205,Central Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,16.68580939,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+206,Central Northeast,percent_of_population_identifying_as_nh_black,2020,14.96999672,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+207,Central Northeast,percent_of_population_identifying_as_nh_multiracial,2020,4.57315644,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+208,Central Northeast,percent_of_population_identifying_as_nh_white,2020,45.50419577,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+209,Lower Far Northeast,percent_of_population_identifying_as_hispanic,2020,9.91070202,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+210,Lower Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,6.49539772,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+211,Lower Far Northeast,percent_of_population_identifying_as_nh_black,2020,10.73911252,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+212,Lower Far Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.11856024,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+213,Lower Far Northeast,percent_of_population_identifying_as_nh_white,2020,68.9984888,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+214,Lower North,percent_of_population_identifying_as_hispanic,2020,14.63286496,Decennial Census,Planning district,26043110.90625,23444.1951369887
+215,Lower North,percent_of_population_identifying_as_nh_asian_pi,2020,5.16195589,Decennial Census,Planning district,26043110.90625,23444.1951369887
+216,Lower North,percent_of_population_identifying_as_nh_black,2020,54.19193994,Decennial Census,Planning district,26043110.90625,23444.1951369887
+217,Lower North,percent_of_population_identifying_as_nh_multiracial,2020,3.15028322,Decennial Census,Planning district,26043110.90625,23444.1951369887
+218,Lower North,percent_of_population_identifying_as_nh_white,2020,22.10929515,Decennial Census,Planning district,26043110.90625,23444.1951369887
+219,Lower Northeast,percent_of_population_identifying_as_hispanic,2020,31.48925013,Decennial Census,Planning district,26196630.046875,26173.9995817545
+220,Lower Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,7.51034201,Decennial Census,Planning district,26196630.046875,26173.9995817545
+221,Lower Northeast,percent_of_population_identifying_as_nh_black,2020,42.37798365,Decennial Census,Planning district,26196630.046875,26173.9995817545
+222,Lower Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.13756336,Decennial Census,Planning district,26196630.046875,26173.9995817545
+223,Lower Northeast,percent_of_population_identifying_as_nh_white,2020,14.35160908,Decennial Census,Planning district,26196630.046875,26173.9995817545
+224,Lower Northwest,percent_of_population_identifying_as_hispanic,2020,5.59623239,Decennial Census,Planning district,41030810.25,35327.1163264975
+225,Lower Northwest,percent_of_population_identifying_as_nh_asian_pi,2020,4.57338386,Decennial Census,Planning district,41030810.25,35327.1163264975
+226,Lower Northwest,percent_of_population_identifying_as_nh_black,2020,12.29625814,Decennial Census,Planning district,41030810.25,35327.1163264975
+227,Lower Northwest,percent_of_population_identifying_as_nh_multiracial,2020,4.27719931,Decennial Census,Planning district,41030810.25,35327.1163264975
+228,Lower Northwest,percent_of_population_identifying_as_nh_white,2020,72.63144339,Decennial Census,Planning district,41030810.25,35327.1163264975
+229,Lower South,percent_of_population_identifying_as_hispanic,2020,4.55696203,Decennial Census,Planning district,38578453.9804688,33784.834848214
+230,Lower South,percent_of_population_identifying_as_nh_asian_pi,2020,8.79324895,Decennial Census,Planning district,38578453.9804688,33784.834848214
+231,Lower South,percent_of_population_identifying_as_nh_black,2020,9.73839662,Decennial Census,Planning district,38578453.9804688,33784.834848214
+232,Lower South,percent_of_population_identifying_as_nh_multiracial,2020,0.91139241,Decennial Census,Planning district,38578453.9804688,33784.834848214
+233,Lower South,percent_of_population_identifying_as_nh_white,2020,75.35864979,Decennial Census,Planning district,38578453.9804688,33784.834848214
+234,Lower Southwest,percent_of_population_identifying_as_hispanic,2020,4.46385945,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+235,Lower Southwest,percent_of_population_identifying_as_nh_asian_pi,2020,8.57920367,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+236,Lower Southwest,percent_of_population_identifying_as_nh_black,2020,77.60909004,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+237,Lower Southwest,percent_of_population_identifying_as_nh_multiracial,2020,2.63534804,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+238,Lower Southwest,percent_of_population_identifying_as_nh_white,2020,6.15869378,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+239,North,percent_of_population_identifying_as_hispanic,2020,49.70471172,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+240,North,percent_of_population_identifying_as_nh_asian_pi,2020,2.8801031,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+241,North,percent_of_population_identifying_as_nh_black,2020,39.97043327,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+242,North,percent_of_population_identifying_as_nh_multiracial,2020,1.81342633,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+243,North,percent_of_population_identifying_as_nh_white,2020,5.06046018,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+244,North Delaware,percent_of_population_identifying_as_hispanic,2020,23.11308634,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+245,North Delaware,percent_of_population_identifying_as_nh_asian_pi,2020,8.76673741,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+246,North Delaware,percent_of_population_identifying_as_nh_black,2020,20.40845459,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+247,North Delaware,percent_of_population_identifying_as_nh_multiracial,2020,3.52496693,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+248,North Delaware,percent_of_population_identifying_as_nh_white,2020,42.62507256,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+249,River Wards,percent_of_population_identifying_as_hispanic,2020,21.48002058,Decennial Census,Planning district,33389487.515625,26635.5328497934
+250,River Wards,percent_of_population_identifying_as_nh_asian_pi,2020,3.30560796,Decennial Census,Planning district,33389487.515625,26635.5328497934
+251,River Wards,percent_of_population_identifying_as_nh_black,2020,9.5395301,Decennial Census,Planning district,33389487.515625,26635.5328497934
+252,River Wards,percent_of_population_identifying_as_nh_multiracial,2020,3.64145658,Decennial Census,Planning district,33389487.515625,26635.5328497934
+253,River Wards,percent_of_population_identifying_as_nh_white,2020,61.41170754,Decennial Census,Planning district,33389487.515625,26635.5328497934
+254,South,percent_of_population_identifying_as_hispanic,2020,11.5657969,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+255,South,percent_of_population_identifying_as_nh_asian_pi,2020,16.1386867,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+256,South,percent_of_population_identifying_as_nh_black,2020,19.07442196,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+257,South,percent_of_population_identifying_as_nh_multiracial,2020,3.22573733,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+258,South,percent_of_population_identifying_as_nh_white,2020,49.40678148,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+259,University Southwest,percent_of_population_identifying_as_hispanic,2020,5.93987225,Decennial Census,Planning district,20517642.7382812,25957.946325914
+260,University Southwest,percent_of_population_identifying_as_nh_asian_pi,2020,14.43829846,Decennial Census,Planning district,20517642.7382812,25957.946325914
+261,University Southwest,percent_of_population_identifying_as_nh_black,2020,43.69676912,Decennial Census,Planning district,20517642.7382812,25957.946325914
+262,University Southwest,percent_of_population_identifying_as_nh_multiracial,2020,3.99347343,Decennial Census,Planning district,20517642.7382812,25957.946325914
+263,University Southwest,percent_of_population_identifying_as_nh_white,2020,31.14353823,Decennial Census,Planning district,20517642.7382812,25957.946325914
+264,Upper Far Northeast,percent_of_population_identifying_as_hispanic,2020,6.04614161,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+265,Upper Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,18.71484599,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+266,Upper Far Northeast,percent_of_population_identifying_as_nh_black,2020,6.97846446,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+267,Upper Far Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.95818504,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+268,Upper Far Northeast,percent_of_population_identifying_as_nh_white,2020,63.67150972,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+269,Upper North,percent_of_population_identifying_as_hispanic,2020,10.72364713,Decennial Census,Planning district,35358639.515625,29542.3900426445
+270,Upper North,percent_of_population_identifying_as_nh_asian_pi,2020,5.57919955,Decennial Census,Planning district,35358639.515625,29542.3900426445
+271,Upper North,percent_of_population_identifying_as_nh_black,2020,76.99478579,Decennial Census,Planning district,35358639.515625,29542.3900426445
+272,Upper North,percent_of_population_identifying_as_nh_multiracial,2020,2.51691094,Decennial Census,Planning district,35358639.515625,29542.3900426445
+273,Upper North,percent_of_population_identifying_as_nh_white,2020,3.37302706,Decennial Census,Planning district,35358639.515625,29542.3900426445
+274,Upper Northwest,percent_of_population_identifying_as_hispanic,2020,4.49834645,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+275,Upper Northwest,percent_of_population_identifying_as_nh_asian_pi,2020,1.79561228,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+276,Upper Northwest,percent_of_population_identifying_as_nh_black,2020,62.87554148,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+277,Upper Northwest,percent_of_population_identifying_as_nh_multiracial,2020,4.20722903,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+278,Upper Northwest,percent_of_population_identifying_as_nh_white,2020,25.67539243,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+279,West,percent_of_population_identifying_as_hispanic,2020,3.32163461,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+280,West,percent_of_population_identifying_as_nh_asian_pi,2020,1.69739511,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+281,West,percent_of_population_identifying_as_nh_black,2020,85.8828214,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+282,West,percent_of_population_identifying_as_nh_multiracial,2020,3.21514228,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+283,West,percent_of_population_identifying_as_nh_white,2020,5.04403226,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+284,West Park,percent_of_population_identifying_as_hispanic,2020,3.8242115,Decennial Census,Planning district,30292368.40625,39826.1908440144
+285,West Park,percent_of_population_identifying_as_nh_asian_pi,2020,3.95408163,Decennial Census,Planning district,30292368.40625,39826.1908440144
+286,West Park,percent_of_population_identifying_as_nh_black,2020,72.01298701,Decennial Census,Planning district,30292368.40625,39826.1908440144
+287,West Park,percent_of_population_identifying_as_nh_multiracial,2020,3.22356215,Decennial Census,Planning district,30292368.40625,39826.1908440144
+288,West Park,percent_of_population_identifying_as_nh_white,2020,16.28246753,Decennial Census,Planning district,30292368.40625,39826.1908440144
+289,Central,percent_of_population_identifying_as_hispanic,2020,6.29097659,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+290,Central,percent_of_population_identifying_as_nh_asian_pi,2020,11.50701704,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+291,Central,percent_of_population_identifying_as_nh_black,2020,10.35374812,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+292,Central,percent_of_population_identifying_as_nh_multiracial,2020,4.06606282,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+293,Central,percent_of_population_identifying_as_nh_white,2020,67.06666842,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+294,Central Northeast,percent_of_population_identifying_as_hispanic,2020,16.08339975,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+295,Central Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,16.68580939,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+296,Central Northeast,percent_of_population_identifying_as_nh_black,2020,14.96999672,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+297,Central Northeast,percent_of_population_identifying_as_nh_multiracial,2020,4.57315644,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+298,Central Northeast,percent_of_population_identifying_as_nh_white,2020,45.50419577,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+299,Lower Far Northeast,percent_of_population_identifying_as_hispanic,2020,9.91070202,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+300,Lower Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,6.49539772,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+301,Lower Far Northeast,percent_of_population_identifying_as_nh_black,2020,10.73911252,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+302,Lower Far Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.11856024,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+303,Lower Far Northeast,percent_of_population_identifying_as_nh_white,2020,68.9984888,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+304,Lower North,percent_of_population_identifying_as_hispanic,2020,14.63286496,Decennial Census,Planning district,26043110.90625,23444.1951369887
+305,Lower North,percent_of_population_identifying_as_nh_asian_pi,2020,5.16195589,Decennial Census,Planning district,26043110.90625,23444.1951369887
+306,Lower North,percent_of_population_identifying_as_nh_black,2020,54.19193994,Decennial Census,Planning district,26043110.90625,23444.1951369887
+307,Lower North,percent_of_population_identifying_as_nh_multiracial,2020,3.15028322,Decennial Census,Planning district,26043110.90625,23444.1951369887
+308,Lower North,percent_of_population_identifying_as_nh_white,2020,22.10929515,Decennial Census,Planning district,26043110.90625,23444.1951369887
+309,Lower Northeast,percent_of_population_identifying_as_hispanic,2020,31.48925013,Decennial Census,Planning district,26196630.046875,26173.9995817545
+310,Lower Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,7.51034201,Decennial Census,Planning district,26196630.046875,26173.9995817545
+311,Lower Northeast,percent_of_population_identifying_as_nh_black,2020,42.37798365,Decennial Census,Planning district,26196630.046875,26173.9995817545
+312,Lower Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.13756336,Decennial Census,Planning district,26196630.046875,26173.9995817545
+313,Lower Northeast,percent_of_population_identifying_as_nh_white,2020,14.35160908,Decennial Census,Planning district,26196630.046875,26173.9995817545
+314,Lower Northwest,percent_of_population_identifying_as_hispanic,2020,5.59623239,Decennial Census,Planning district,41030810.25,35327.1163264975
+315,Lower Northwest,percent_of_population_identifying_as_nh_asian_pi,2020,4.57338386,Decennial Census,Planning district,41030810.25,35327.1163264975
+316,Lower Northwest,percent_of_population_identifying_as_nh_black,2020,12.29625814,Decennial Census,Planning district,41030810.25,35327.1163264975
+317,Lower Northwest,percent_of_population_identifying_as_nh_multiracial,2020,4.27719931,Decennial Census,Planning district,41030810.25,35327.1163264975
+318,Lower Northwest,percent_of_population_identifying_as_nh_white,2020,72.63144339,Decennial Census,Planning district,41030810.25,35327.1163264975
+319,Lower South,percent_of_population_identifying_as_hispanic,2020,4.55696203,Decennial Census,Planning district,38578453.9804688,33784.834848214
+320,Lower South,percent_of_population_identifying_as_nh_asian_pi,2020,8.79324895,Decennial Census,Planning district,38578453.9804688,33784.834848214
+321,Lower South,percent_of_population_identifying_as_nh_black,2020,9.73839662,Decennial Census,Planning district,38578453.9804688,33784.834848214
+322,Lower South,percent_of_population_identifying_as_nh_multiracial,2020,0.91139241,Decennial Census,Planning district,38578453.9804688,33784.834848214
+323,Lower South,percent_of_population_identifying_as_nh_white,2020,75.35864979,Decennial Census,Planning district,38578453.9804688,33784.834848214
+324,Lower Southwest,percent_of_population_identifying_as_hispanic,2020,4.46385945,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+325,Lower Southwest,percent_of_population_identifying_as_nh_asian_pi,2020,8.57920367,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+326,Lower Southwest,percent_of_population_identifying_as_nh_black,2020,77.60909004,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+327,Lower Southwest,percent_of_population_identifying_as_nh_multiracial,2020,2.63534804,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+328,Lower Southwest,percent_of_population_identifying_as_nh_white,2020,6.15869378,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+329,North,percent_of_population_identifying_as_hispanic,2020,49.70471172,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+330,North,percent_of_population_identifying_as_nh_asian_pi,2020,2.8801031,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+331,North,percent_of_population_identifying_as_nh_black,2020,39.97043327,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+332,North,percent_of_population_identifying_as_nh_multiracial,2020,1.81342633,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+333,North,percent_of_population_identifying_as_nh_white,2020,5.06046018,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+334,North Delaware,percent_of_population_identifying_as_hispanic,2020,23.11308634,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+335,North Delaware,percent_of_population_identifying_as_nh_asian_pi,2020,8.76673741,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+336,North Delaware,percent_of_population_identifying_as_nh_black,2020,20.40845459,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+337,North Delaware,percent_of_population_identifying_as_nh_multiracial,2020,3.52496693,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+338,North Delaware,percent_of_population_identifying_as_nh_white,2020,42.62507256,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+339,River Wards,percent_of_population_identifying_as_hispanic,2020,21.48002058,Decennial Census,Planning district,33389487.515625,26635.5328497934
+340,River Wards,percent_of_population_identifying_as_nh_asian_pi,2020,3.30560796,Decennial Census,Planning district,33389487.515625,26635.5328497934
+341,River Wards,percent_of_population_identifying_as_nh_black,2020,9.5395301,Decennial Census,Planning district,33389487.515625,26635.5328497934
+342,River Wards,percent_of_population_identifying_as_nh_multiracial,2020,3.64145658,Decennial Census,Planning district,33389487.515625,26635.5328497934
+343,River Wards,percent_of_population_identifying_as_nh_white,2020,61.41170754,Decennial Census,Planning district,33389487.515625,26635.5328497934
+344,South,percent_of_population_identifying_as_hispanic,2020,11.5657969,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+345,South,percent_of_population_identifying_as_nh_asian_pi,2020,16.1386867,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+346,South,percent_of_population_identifying_as_nh_black,2020,19.07442196,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+347,South,percent_of_population_identifying_as_nh_multiracial,2020,3.22573733,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+348,South,percent_of_population_identifying_as_nh_white,2020,49.40678148,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+349,University Southwest,percent_of_population_identifying_as_hispanic,2020,5.93987225,Decennial Census,Planning district,20517642.7382812,25957.946325914
+350,University Southwest,percent_of_population_identifying_as_nh_asian_pi,2020,14.43829846,Decennial Census,Planning district,20517642.7382812,25957.946325914
+351,University Southwest,percent_of_population_identifying_as_nh_black,2020,43.69676912,Decennial Census,Planning district,20517642.7382812,25957.946325914
+352,University Southwest,percent_of_population_identifying_as_nh_multiracial,2020,3.99347343,Decennial Census,Planning district,20517642.7382812,25957.946325914
+353,University Southwest,percent_of_population_identifying_as_nh_white,2020,31.14353823,Decennial Census,Planning district,20517642.7382812,25957.946325914
+354,Upper Far Northeast,percent_of_population_identifying_as_hispanic,2020,6.04614161,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+355,Upper Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,18.71484599,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+356,Upper Far Northeast,percent_of_population_identifying_as_nh_black,2020,6.97846446,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+357,Upper Far Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.95818504,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+358,Upper Far Northeast,percent_of_population_identifying_as_nh_white,2020,63.67150972,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+359,Upper North,percent_of_population_identifying_as_hispanic,2020,10.72364713,Decennial Census,Planning district,35358639.515625,29542.3900426445
+360,Upper North,percent_of_population_identifying_as_nh_asian_pi,2020,5.57919955,Decennial Census,Planning district,35358639.515625,29542.3900426445
+361,Upper North,percent_of_population_identifying_as_nh_black,2020,76.99478579,Decennial Census,Planning district,35358639.515625,29542.3900426445
+362,Upper North,percent_of_population_identifying_as_nh_multiracial,2020,2.51691094,Decennial Census,Planning district,35358639.515625,29542.3900426445
+363,Upper North,percent_of_population_identifying_as_nh_white,2020,3.37302706,Decennial Census,Planning district,35358639.515625,29542.3900426445
+364,Upper Northwest,percent_of_population_identifying_as_hispanic,2020,4.49834645,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+365,Upper Northwest,percent_of_population_identifying_as_nh_asian_pi,2020,1.79561228,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+366,Upper Northwest,percent_of_population_identifying_as_nh_black,2020,62.87554148,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+367,Upper Northwest,percent_of_population_identifying_as_nh_multiracial,2020,4.20722903,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+368,Upper Northwest,percent_of_population_identifying_as_nh_white,2020,25.67539243,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+369,West,percent_of_population_identifying_as_hispanic,2020,3.32163461,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+370,West,percent_of_population_identifying_as_nh_asian_pi,2020,1.69739511,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+371,West,percent_of_population_identifying_as_nh_black,2020,85.8828214,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+372,West,percent_of_population_identifying_as_nh_multiracial,2020,3.21514228,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+373,West,percent_of_population_identifying_as_nh_white,2020,5.04403226,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+374,West Park,percent_of_population_identifying_as_hispanic,2020,3.8242115,Decennial Census,Planning district,30292368.40625,39826.1908440144
+375,West Park,percent_of_population_identifying_as_nh_asian_pi,2020,3.95408163,Decennial Census,Planning district,30292368.40625,39826.1908440144
+376,West Park,percent_of_population_identifying_as_nh_black,2020,72.01298701,Decennial Census,Planning district,30292368.40625,39826.1908440144
+377,West Park,percent_of_population_identifying_as_nh_multiracial,2020,3.22356215,Decennial Census,Planning district,30292368.40625,39826.1908440144
+378,West Park,percent_of_population_identifying_as_nh_white,2020,16.28246753,Decennial Census,Planning district,30292368.40625,39826.1908440144
+379,Central,percent_of_population_identifying_as_hispanic,2020,6.29097659,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+380,Central,percent_of_population_identifying_as_nh_asian_pi,2020,11.50701704,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+381,Central,percent_of_population_identifying_as_nh_black,2020,10.35374812,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+382,Central,percent_of_population_identifying_as_nh_multiracial,2020,4.06606282,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+383,Central,percent_of_population_identifying_as_nh_white,2020,67.06666842,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+384,Central Northeast,percent_of_population_identifying_as_hispanic,2020,16.08339975,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+385,Central Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,16.68580939,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+386,Central Northeast,percent_of_population_identifying_as_nh_black,2020,14.96999672,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+387,Central Northeast,percent_of_population_identifying_as_nh_multiracial,2020,4.57315644,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+388,Central Northeast,percent_of_population_identifying_as_nh_white,2020,45.50419577,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+389,Lower Far Northeast,percent_of_population_identifying_as_hispanic,2020,9.91070202,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+390,Lower Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,6.49539772,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+391,Lower Far Northeast,percent_of_population_identifying_as_nh_black,2020,10.73911252,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+392,Lower Far Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.11856024,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+393,Lower Far Northeast,percent_of_population_identifying_as_nh_white,2020,68.9984888,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+394,Lower North,percent_of_population_identifying_as_hispanic,2020,14.63286496,Decennial Census,Planning district,26043110.90625,23444.1951369887
+395,Lower North,percent_of_population_identifying_as_nh_asian_pi,2020,5.16195589,Decennial Census,Planning district,26043110.90625,23444.1951369887
+396,Lower North,percent_of_population_identifying_as_nh_black,2020,54.19193994,Decennial Census,Planning district,26043110.90625,23444.1951369887
+397,Lower North,percent_of_population_identifying_as_nh_multiracial,2020,3.15028322,Decennial Census,Planning district,26043110.90625,23444.1951369887
+398,Lower North,percent_of_population_identifying_as_nh_white,2020,22.10929515,Decennial Census,Planning district,26043110.90625,23444.1951369887
+399,Lower Northeast,percent_of_population_identifying_as_hispanic,2020,31.48925013,Decennial Census,Planning district,26196630.046875,26173.9995817545
+400,Lower Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,7.51034201,Decennial Census,Planning district,26196630.046875,26173.9995817545
+401,Lower Northeast,percent_of_population_identifying_as_nh_black,2020,42.37798365,Decennial Census,Planning district,26196630.046875,26173.9995817545
+402,Lower Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.13756336,Decennial Census,Planning district,26196630.046875,26173.9995817545
+403,Lower Northeast,percent_of_population_identifying_as_nh_white,2020,14.35160908,Decennial Census,Planning district,26196630.046875,26173.9995817545
+404,Lower Northwest,percent_of_population_identifying_as_hispanic,2020,5.59623239,Decennial Census,Planning district,41030810.25,35327.1163264975
+405,Lower Northwest,percent_of_population_identifying_as_nh_asian_pi,2020,4.57338386,Decennial Census,Planning district,41030810.25,35327.1163264975
+406,Lower Northwest,percent_of_population_identifying_as_nh_black,2020,12.29625814,Decennial Census,Planning district,41030810.25,35327.1163264975
+407,Lower Northwest,percent_of_population_identifying_as_nh_multiracial,2020,4.27719931,Decennial Census,Planning district,41030810.25,35327.1163264975
+408,Lower Northwest,percent_of_population_identifying_as_nh_white,2020,72.63144339,Decennial Census,Planning district,41030810.25,35327.1163264975
+409,Lower South,percent_of_population_identifying_as_hispanic,2020,4.55696203,Decennial Census,Planning district,38578453.9804688,33784.834848214
+410,Lower South,percent_of_population_identifying_as_nh_asian_pi,2020,8.79324895,Decennial Census,Planning district,38578453.9804688,33784.834848214
+411,Lower South,percent_of_population_identifying_as_nh_black,2020,9.73839662,Decennial Census,Planning district,38578453.9804688,33784.834848214
+412,Lower South,percent_of_population_identifying_as_nh_multiracial,2020,0.91139241,Decennial Census,Planning district,38578453.9804688,33784.834848214
+413,Lower South,percent_of_population_identifying_as_nh_white,2020,75.35864979,Decennial Census,Planning district,38578453.9804688,33784.834848214
+414,Lower Southwest,percent_of_population_identifying_as_hispanic,2020,4.46385945,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+415,Lower Southwest,percent_of_population_identifying_as_nh_asian_pi,2020,8.57920367,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+416,Lower Southwest,percent_of_population_identifying_as_nh_black,2020,77.60909004,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+417,Lower Southwest,percent_of_population_identifying_as_nh_multiracial,2020,2.63534804,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+418,Lower Southwest,percent_of_population_identifying_as_nh_white,2020,6.15869378,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+419,North,percent_of_population_identifying_as_hispanic,2020,49.70471172,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+420,North,percent_of_population_identifying_as_nh_asian_pi,2020,2.8801031,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+421,North,percent_of_population_identifying_as_nh_black,2020,39.97043327,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+422,North,percent_of_population_identifying_as_nh_multiracial,2020,1.81342633,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+423,North,percent_of_population_identifying_as_nh_white,2020,5.06046018,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+424,North Delaware,percent_of_population_identifying_as_hispanic,2020,23.11308634,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+425,North Delaware,percent_of_population_identifying_as_nh_asian_pi,2020,8.76673741,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+426,North Delaware,percent_of_population_identifying_as_nh_black,2020,20.40845459,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+427,North Delaware,percent_of_population_identifying_as_nh_multiracial,2020,3.52496693,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+428,North Delaware,percent_of_population_identifying_as_nh_white,2020,42.62507256,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+429,River Wards,percent_of_population_identifying_as_hispanic,2020,21.48002058,Decennial Census,Planning district,33389487.515625,26635.5328497934
+430,River Wards,percent_of_population_identifying_as_nh_asian_pi,2020,3.30560796,Decennial Census,Planning district,33389487.515625,26635.5328497934
+431,River Wards,percent_of_population_identifying_as_nh_black,2020,9.5395301,Decennial Census,Planning district,33389487.515625,26635.5328497934
+432,River Wards,percent_of_population_identifying_as_nh_multiracial,2020,3.64145658,Decennial Census,Planning district,33389487.515625,26635.5328497934
+433,River Wards,percent_of_population_identifying_as_nh_white,2020,61.41170754,Decennial Census,Planning district,33389487.515625,26635.5328497934
+434,South,percent_of_population_identifying_as_hispanic,2020,11.5657969,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+435,South,percent_of_population_identifying_as_nh_asian_pi,2020,16.1386867,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+436,South,percent_of_population_identifying_as_nh_black,2020,19.07442196,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+437,South,percent_of_population_identifying_as_nh_multiracial,2020,3.22573733,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+438,South,percent_of_population_identifying_as_nh_white,2020,49.40678148,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+439,University Southwest,percent_of_population_identifying_as_hispanic,2020,5.93987225,Decennial Census,Planning district,20517642.7382812,25957.946325914
+440,University Southwest,percent_of_population_identifying_as_nh_asian_pi,2020,14.43829846,Decennial Census,Planning district,20517642.7382812,25957.946325914
+441,University Southwest,percent_of_population_identifying_as_nh_black,2020,43.69676912,Decennial Census,Planning district,20517642.7382812,25957.946325914
+442,University Southwest,percent_of_population_identifying_as_nh_multiracial,2020,3.99347343,Decennial Census,Planning district,20517642.7382812,25957.946325914
+443,University Southwest,percent_of_population_identifying_as_nh_white,2020,31.14353823,Decennial Census,Planning district,20517642.7382812,25957.946325914
+444,Upper Far Northeast,percent_of_population_identifying_as_hispanic,2020,6.04614161,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+445,Upper Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,18.71484599,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+446,Upper Far Northeast,percent_of_population_identifying_as_nh_black,2020,6.97846446,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+447,Upper Far Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.95818504,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+448,Upper Far Northeast,percent_of_population_identifying_as_nh_white,2020,63.67150972,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+449,Upper North,percent_of_population_identifying_as_hispanic,2020,10.72364713,Decennial Census,Planning district,35358639.515625,29542.3900426445
+450,Upper North,percent_of_population_identifying_as_nh_asian_pi,2020,5.57919955,Decennial Census,Planning district,35358639.515625,29542.3900426445
+451,Upper North,percent_of_population_identifying_as_nh_black,2020,76.99478579,Decennial Census,Planning district,35358639.515625,29542.3900426445
+452,Upper North,percent_of_population_identifying_as_nh_multiracial,2020,2.51691094,Decennial Census,Planning district,35358639.515625,29542.3900426445
+453,Upper North,percent_of_population_identifying_as_nh_white,2020,3.37302706,Decennial Census,Planning district,35358639.515625,29542.3900426445
+454,Upper Northwest,percent_of_population_identifying_as_hispanic,2020,4.49834645,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+455,Upper Northwest,percent_of_population_identifying_as_nh_asian_pi,2020,1.79561228,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+456,Upper Northwest,percent_of_population_identifying_as_nh_black,2020,62.87554148,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+457,Upper Northwest,percent_of_population_identifying_as_nh_multiracial,2020,4.20722903,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+458,Upper Northwest,percent_of_population_identifying_as_nh_white,2020,25.67539243,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+459,West,percent_of_population_identifying_as_hispanic,2020,3.32163461,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+460,West,percent_of_population_identifying_as_nh_asian_pi,2020,1.69739511,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+461,West,percent_of_population_identifying_as_nh_black,2020,85.8828214,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+462,West,percent_of_population_identifying_as_nh_multiracial,2020,3.21514228,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+463,West,percent_of_population_identifying_as_nh_white,2020,5.04403226,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+464,West Park,percent_of_population_identifying_as_hispanic,2020,3.8242115,Decennial Census,Planning district,30292368.40625,39826.1908440144
+465,West Park,percent_of_population_identifying_as_nh_asian_pi,2020,3.95408163,Decennial Census,Planning district,30292368.40625,39826.1908440144
+466,West Park,percent_of_population_identifying_as_nh_black,2020,72.01298701,Decennial Census,Planning district,30292368.40625,39826.1908440144
+467,West Park,percent_of_population_identifying_as_nh_multiracial,2020,3.22356215,Decennial Census,Planning district,30292368.40625,39826.1908440144
+468,West Park,percent_of_population_identifying_as_nh_white,2020,16.28246753,Decennial Census,Planning district,30292368.40625,39826.1908440144
+469,Central,percent_of_population_reporting_no_checkup_in_past_year,2021,27.99096066,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,28221347.6523438,28401.8319638964
+470,Central Northeast,percent_of_population_reporting_no_checkup_in_past_year,2021,25.62110367,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,36161925.0546875,33483.0495145081
+471,Lower Far Northeast,percent_of_population_reporting_no_checkup_in_past_year,2021,25.94844465,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,48752553.8671875,36958.0828776674
+472,Lower North,percent_of_population_reporting_no_checkup_in_past_year,2021,23.64324004,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,26043110.90625,23444.1951369887
+473,Lower Northeast,percent_of_population_reporting_no_checkup_in_past_year,2021,25.93550902,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,26196630.046875,26173.9995817545
+474,Lower Northwest,percent_of_population_reporting_no_checkup_in_past_year,2021,28.03439877,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,41030810.25,35327.1163264975
+475,Lower South,percent_of_population_reporting_no_checkup_in_past_year,2021,24.9,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,38578453.9804688,33784.834848214
+476,Lower Southwest,percent_of_population_reporting_no_checkup_in_past_year,2021,22.52165989,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,44293569.4296875,34459.7515955483
+477,North,percent_of_population_reporting_no_checkup_in_past_year,2021,25.72971158,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,37967078.2265625,29849.9992806263
+478,North Delaware,percent_of_population_reporting_no_checkup_in_past_year,2021,27.31915712,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,42853089.5039062,35525.3465301754
+479,River Wards,percent_of_population_reporting_no_checkup_in_past_year,2021,28.39531082,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,33389487.515625,26635.5328497934
+480,South,percent_of_population_reporting_no_checkup_in_past_year,2021,25.68281101,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,27648946.0585938,25915.0009676174
+481,University Southwest,percent_of_population_reporting_no_checkup_in_past_year,2021,25.49900475,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,20517642.7382812,25957.946325914
+482,Upper Far Northeast,percent_of_population_reporting_no_checkup_in_past_year,2021,24.25226034,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,46331643.6328125,37906.7457302146
+483,Upper North,percent_of_population_reporting_no_checkup_in_past_year,2021,20.87112847,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,35358639.515625,29542.3900426445
+484,Upper Northwest,percent_of_population_reporting_no_checkup_in_past_year,2021,20.69245296,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,45269938.6523438,32725.2887340259
+485,West,percent_of_population_reporting_no_checkup_in_past_year,2021,19.27916359,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,20609390.0546875,27025.1814673293
+486,West Park,percent_of_population_reporting_no_checkup_in_past_year,2021,21.14657291,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,30292368.40625,39826.1908440144
+487,Central,percent_of_population_identifying_as_hispanic,2020,6.29097659,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+488,Central,percent_of_population_identifying_as_nh_asian_pi,2020,11.50701704,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+489,Central,percent_of_population_identifying_as_nh_black,2020,10.35374812,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+490,Central,percent_of_population_identifying_as_nh_multiracial,2020,4.06606282,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+491,Central,percent_of_population_identifying_as_nh_white,2020,67.06666842,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+492,Central Northeast,percent_of_population_identifying_as_hispanic,2020,16.08339975,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+493,Central Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,16.68580939,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+494,Central Northeast,percent_of_population_identifying_as_nh_black,2020,14.96999672,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+495,Central Northeast,percent_of_population_identifying_as_nh_multiracial,2020,4.57315644,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+496,Central Northeast,percent_of_population_identifying_as_nh_white,2020,45.50419577,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+497,Lower Far Northeast,percent_of_population_identifying_as_hispanic,2020,9.91070202,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+498,Lower Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,6.49539772,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+499,Lower Far Northeast,percent_of_population_identifying_as_nh_black,2020,10.73911252,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+500,Lower Far Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.11856024,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+501,Lower Far Northeast,percent_of_population_identifying_as_nh_white,2020,68.9984888,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+502,Lower North,percent_of_population_identifying_as_hispanic,2020,14.63286496,Decennial Census,Planning district,26043110.90625,23444.1951369887
+503,Lower North,percent_of_population_identifying_as_nh_asian_pi,2020,5.16195589,Decennial Census,Planning district,26043110.90625,23444.1951369887
+504,Lower North,percent_of_population_identifying_as_nh_black,2020,54.19193994,Decennial Census,Planning district,26043110.90625,23444.1951369887
+505,Lower North,percent_of_population_identifying_as_nh_multiracial,2020,3.15028322,Decennial Census,Planning district,26043110.90625,23444.1951369887
+506,Lower North,percent_of_population_identifying_as_nh_white,2020,22.10929515,Decennial Census,Planning district,26043110.90625,23444.1951369887
+507,Lower Northeast,percent_of_population_identifying_as_hispanic,2020,31.48925013,Decennial Census,Planning district,26196630.046875,26173.9995817545
+508,Lower Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,7.51034201,Decennial Census,Planning district,26196630.046875,26173.9995817545
+509,Lower Northeast,percent_of_population_identifying_as_nh_black,2020,42.37798365,Decennial Census,Planning district,26196630.046875,26173.9995817545
+510,Lower Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.13756336,Decennial Census,Planning district,26196630.046875,26173.9995817545
+511,Lower Northeast,percent_of_population_identifying_as_nh_white,2020,14.35160908,Decennial Census,Planning district,26196630.046875,26173.9995817545
+512,Lower Northwest,percent_of_population_identifying_as_hispanic,2020,5.59623239,Decennial Census,Planning district,41030810.25,35327.1163264975
+513,Lower Northwest,percent_of_population_identifying_as_nh_asian_pi,2020,4.57338386,Decennial Census,Planning district,41030810.25,35327.1163264975
+514,Lower Northwest,percent_of_population_identifying_as_nh_black,2020,12.29625814,Decennial Census,Planning district,41030810.25,35327.1163264975
+515,Lower Northwest,percent_of_population_identifying_as_nh_multiracial,2020,4.27719931,Decennial Census,Planning district,41030810.25,35327.1163264975
+516,Lower Northwest,percent_of_population_identifying_as_nh_white,2020,72.63144339,Decennial Census,Planning district,41030810.25,35327.1163264975
+517,Lower South,percent_of_population_identifying_as_hispanic,2020,4.55696203,Decennial Census,Planning district,38578453.9804688,33784.834848214
+518,Lower South,percent_of_population_identifying_as_nh_asian_pi,2020,8.79324895,Decennial Census,Planning district,38578453.9804688,33784.834848214
+519,Lower South,percent_of_population_identifying_as_nh_black,2020,9.73839662,Decennial Census,Planning district,38578453.9804688,33784.834848214
+520,Lower South,percent_of_population_identifying_as_nh_multiracial,2020,0.91139241,Decennial Census,Planning district,38578453.9804688,33784.834848214
+521,Lower South,percent_of_population_identifying_as_nh_white,2020,75.35864979,Decennial Census,Planning district,38578453.9804688,33784.834848214
+522,Lower Southwest,percent_of_population_identifying_as_hispanic,2020,4.46385945,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+523,Lower Southwest,percent_of_population_identifying_as_nh_asian_pi,2020,8.57920367,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+524,Lower Southwest,percent_of_population_identifying_as_nh_black,2020,77.60909004,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+525,Lower Southwest,percent_of_population_identifying_as_nh_multiracial,2020,2.63534804,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+526,Lower Southwest,percent_of_population_identifying_as_nh_white,2020,6.15869378,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+527,North,percent_of_population_identifying_as_hispanic,2020,49.70471172,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+528,North,percent_of_population_identifying_as_nh_asian_pi,2020,2.8801031,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+529,North,percent_of_population_identifying_as_nh_black,2020,39.97043327,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+530,North,percent_of_population_identifying_as_nh_multiracial,2020,1.81342633,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+531,North,percent_of_population_identifying_as_nh_white,2020,5.06046018,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+532,North Delaware,percent_of_population_identifying_as_hispanic,2020,23.11308634,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+533,North Delaware,percent_of_population_identifying_as_nh_asian_pi,2020,8.76673741,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+534,North Delaware,percent_of_population_identifying_as_nh_black,2020,20.40845459,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+535,North Delaware,percent_of_population_identifying_as_nh_multiracial,2020,3.52496693,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+536,North Delaware,percent_of_population_identifying_as_nh_white,2020,42.62507256,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+537,River Wards,percent_of_population_identifying_as_hispanic,2020,21.48002058,Decennial Census,Planning district,33389487.515625,26635.5328497934
+538,River Wards,percent_of_population_identifying_as_nh_asian_pi,2020,3.30560796,Decennial Census,Planning district,33389487.515625,26635.5328497934
+539,River Wards,percent_of_population_identifying_as_nh_black,2020,9.5395301,Decennial Census,Planning district,33389487.515625,26635.5328497934
+540,River Wards,percent_of_population_identifying_as_nh_multiracial,2020,3.64145658,Decennial Census,Planning district,33389487.515625,26635.5328497934
+541,River Wards,percent_of_population_identifying_as_nh_white,2020,61.41170754,Decennial Census,Planning district,33389487.515625,26635.5328497934
+542,South,percent_of_population_identifying_as_hispanic,2020,11.5657969,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+543,South,percent_of_population_identifying_as_nh_asian_pi,2020,16.1386867,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+544,South,percent_of_population_identifying_as_nh_black,2020,19.07442196,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+545,South,percent_of_population_identifying_as_nh_multiracial,2020,3.22573733,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+546,South,percent_of_population_identifying_as_nh_white,2020,49.40678148,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+547,University Southwest,percent_of_population_identifying_as_hispanic,2020,5.93987225,Decennial Census,Planning district,20517642.7382812,25957.946325914
+548,University Southwest,percent_of_population_identifying_as_nh_asian_pi,2020,14.43829846,Decennial Census,Planning district,20517642.7382812,25957.946325914
+549,University Southwest,percent_of_population_identifying_as_nh_black,2020,43.69676912,Decennial Census,Planning district,20517642.7382812,25957.946325914
+550,University Southwest,percent_of_population_identifying_as_nh_multiracial,2020,3.99347343,Decennial Census,Planning district,20517642.7382812,25957.946325914
+551,University Southwest,percent_of_population_identifying_as_nh_white,2020,31.14353823,Decennial Census,Planning district,20517642.7382812,25957.946325914
+552,Upper Far Northeast,percent_of_population_identifying_as_hispanic,2020,6.04614161,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+553,Upper Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2020,18.71484599,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+554,Upper Far Northeast,percent_of_population_identifying_as_nh_black,2020,6.97846446,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+555,Upper Far Northeast,percent_of_population_identifying_as_nh_multiracial,2020,3.95818504,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+556,Upper Far Northeast,percent_of_population_identifying_as_nh_white,2020,63.67150972,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+557,Upper North,percent_of_population_identifying_as_hispanic,2020,10.72364713,Decennial Census,Planning district,35358639.515625,29542.3900426445
+558,Upper North,percent_of_population_identifying_as_nh_asian_pi,2020,5.57919955,Decennial Census,Planning district,35358639.515625,29542.3900426445
+559,Upper North,percent_of_population_identifying_as_nh_black,2020,76.99478579,Decennial Census,Planning district,35358639.515625,29542.3900426445
+560,Upper North,percent_of_population_identifying_as_nh_multiracial,2020,2.51691094,Decennial Census,Planning district,35358639.515625,29542.3900426445
+561,Upper North,percent_of_population_identifying_as_nh_white,2020,3.37302706,Decennial Census,Planning district,35358639.515625,29542.3900426445
+562,Upper Northwest,percent_of_population_identifying_as_hispanic,2020,4.49834645,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+563,Upper Northwest,percent_of_population_identifying_as_nh_asian_pi,2020,1.79561228,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+564,Upper Northwest,percent_of_population_identifying_as_nh_black,2020,62.87554148,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+565,Upper Northwest,percent_of_population_identifying_as_nh_multiracial,2020,4.20722903,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+566,Upper Northwest,percent_of_population_identifying_as_nh_white,2020,25.67539243,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+567,West,percent_of_population_identifying_as_hispanic,2020,3.32163461,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+568,West,percent_of_population_identifying_as_nh_asian_pi,2020,1.69739511,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+569,West,percent_of_population_identifying_as_nh_black,2020,85.8828214,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+570,West,percent_of_population_identifying_as_nh_multiracial,2020,3.21514228,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+571,West,percent_of_population_identifying_as_nh_white,2020,5.04403226,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+572,West Park,percent_of_population_identifying_as_hispanic,2020,3.8242115,Decennial Census,Planning district,30292368.40625,39826.1908440144
+573,West Park,percent_of_population_identifying_as_nh_asian_pi,2020,3.95408163,Decennial Census,Planning district,30292368.40625,39826.1908440144
+574,West Park,percent_of_population_identifying_as_nh_black,2020,72.01298701,Decennial Census,Planning district,30292368.40625,39826.1908440144
+575,West Park,percent_of_population_identifying_as_nh_multiracial,2020,3.22356215,Decennial Census,Planning district,30292368.40625,39826.1908440144
+576,West Park,percent_of_population_identifying_as_nh_white,2020,16.28246753,Decennial Census,Planning district,30292368.40625,39826.1908440144
+577,Central,percent_of_population_in_poverty,2019,11.18813743,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+578,Central,percent_of_population_in_poverty,2014,14.39289636,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+579,Central,percent_of_adult_population_without_bachelors_degree,2019,24.99331039,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+580,Central,percent_of_adult_population_without_bachelors_degree,2014,29.4310723,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+581,Central,unemployment_rate_in_population_16_and_older,2019,3.38566518,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+582,Central,unemployment_rate_in_population_16_and_older,2014,6.29668683,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+583,Central,percent_of_population_age_65_or_older,2019,14.34294506,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+584,Central,percent_of_population_age_65_or_older,2014,12.82211508,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+585,Central,percent_of_population_without_health_insurance,2019,3.5866576,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+586,Central,percent_of_population_without_health_insurance,2014,7.28328061,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+587,Central,percent_of_population_with_a_disability,2019,9.29379229,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+588,Central,percent_of_population_with_a_disability,2014,8.91055154,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+589,Central,percent_of_population_identifying_as_nh_white,2019,67.25083398,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+590,Central,percent_of_population_identifying_as_nh_white,2014,66.78508293,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+591,Central,percent_of_population_identifying_as_nh_black,2019,12.69097778,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+592,Central,percent_of_population_identifying_as_nh_black,2014,14.69968789,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+593,Central,percent_of_population_identifying_as_nh_asian_pi,2019,10.86535972,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+594,Central,percent_of_population_identifying_as_nh_asian_pi,2014,9.25338544,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+595,Central,percent_of_population_identifying_as_nh_multiracial,2019,3.0929641,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+596,Central,percent_of_population_identifying_as_nh_multiracial,2014,2.13233864,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+597,Central,percent_of_population_identifying_as_hispanic,2019,5.73428384,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+598,Central,percent_of_population_identifying_as_hispanic,2014,6.50105306,American Community Survey 5-Year Estimates,Planning district,28221347.6523438,28401.8319638964
+599,Central Northeast,percent_of_population_in_poverty,2019,17.9838565,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+600,Central Northeast,percent_of_population_in_poverty,2014,15.53416863,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+601,Central Northeast,percent_of_adult_population_without_bachelors_degree,2019,74.72852409,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+602,Central Northeast,percent_of_adult_population_without_bachelors_degree,2014,79.52679158,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+603,Central Northeast,unemployment_rate_in_population_16_and_older,2019,7.14223642,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+604,Central Northeast,unemployment_rate_in_population_16_and_older,2014,12.19382329,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+605,Central Northeast,percent_of_population_age_65_or_older,2019,15.47057305,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+606,Central Northeast,percent_of_population_age_65_or_older,2014,14.93849304,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+607,Central Northeast,percent_of_population_without_health_insurance,2019,10.57850452,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+608,Central Northeast,percent_of_population_without_health_insurance,2014,17.55070014,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+609,Central Northeast,percent_of_population_with_a_disability,2019,14.88093819,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+610,Central Northeast,percent_of_population_with_a_disability,2014,14.00531144,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+611,Central Northeast,percent_of_population_identifying_as_nh_white,2019,46.64647745,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+612,Central Northeast,percent_of_population_identifying_as_nh_white,2014,58.24187597,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+613,Central Northeast,percent_of_population_identifying_as_nh_black,2019,17.46954011,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+614,Central Northeast,percent_of_population_identifying_as_nh_black,2014,14.55898107,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+615,Central Northeast,percent_of_population_identifying_as_nh_asian_pi,2019,14.37190412,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+616,Central Northeast,percent_of_population_identifying_as_nh_asian_pi,2014,12.28544221,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+617,Central Northeast,percent_of_population_identifying_as_nh_multiracial,2019,2.55534427,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+618,Central Northeast,percent_of_population_identifying_as_nh_multiracial,2014,2.53660279,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+619,Central Northeast,percent_of_population_identifying_as_hispanic,2019,16.98593798,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+620,Central Northeast,percent_of_population_identifying_as_hispanic,2014,11.82359243,American Community Survey 5-Year Estimates,Planning district,36161925.0546875,33483.0495145081
+621,Lower Far Northeast,percent_of_population_in_poverty,2019,8.39147314,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+622,Lower Far Northeast,percent_of_population_in_poverty,2014,9.6645525,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+623,Lower Far Northeast,percent_of_adult_population_without_bachelors_degree,2019,76.53258354,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+624,Lower Far Northeast,percent_of_adult_population_without_bachelors_degree,2014,79.80717699,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+625,Lower Far Northeast,unemployment_rate_in_population_16_and_older,2019,5.37005774,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+626,Lower Far Northeast,unemployment_rate_in_population_16_and_older,2014,10.97500614,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+627,Lower Far Northeast,percent_of_population_age_65_or_older,2019,16.28407461,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+628,Lower Far Northeast,percent_of_population_age_65_or_older,2014,16.3453576,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+629,Lower Far Northeast,percent_of_population_without_health_insurance,2019,5.90769741,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+630,Lower Far Northeast,percent_of_population_without_health_insurance,2014,8.26636696,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+631,Lower Far Northeast,percent_of_population_with_a_disability,2019,14.08015025,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+632,Lower Far Northeast,percent_of_population_with_a_disability,2014,14.22871593,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+633,Lower Far Northeast,percent_of_population_identifying_as_nh_white,2019,72.85481735,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+634,Lower Far Northeast,percent_of_population_identifying_as_nh_white,2014,77.21806727,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+635,Lower Far Northeast,percent_of_population_identifying_as_nh_black,2019,10.83765589,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+636,Lower Far Northeast,percent_of_population_identifying_as_nh_black,2014,9.02802138,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+637,Lower Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2019,4.42142148,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+638,Lower Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2014,5.74599745,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+639,Lower Far Northeast,percent_of_population_identifying_as_nh_multiracial,2019,1.76029136,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+640,Lower Far Northeast,percent_of_population_identifying_as_nh_multiracial,2014,1.32599941,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+641,Lower Far Northeast,percent_of_population_identifying_as_hispanic,2019,9.72850679,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+642,Lower Far Northeast,percent_of_population_identifying_as_hispanic,2014,6.59070818,American Community Survey 5-Year Estimates,Planning district,48752553.8671875,36958.0828776674
+643,Lower North,percent_of_population_in_poverty,2019,41.85119679,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+644,Lower North,percent_of_population_in_poverty,2014,46.00538652,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+645,Lower North,percent_of_adult_population_without_bachelors_degree,2019,81.35274004,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+646,Lower North,percent_of_adult_population_without_bachelors_degree,2014,88.95384906,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+647,Lower North,unemployment_rate_in_population_16_and_older,2019,14.19529973,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+648,Lower North,unemployment_rate_in_population_16_and_older,2014,20.97443858,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+649,Lower North,percent_of_population_age_65_or_older,2019,10.40602372,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+650,Lower North,percent_of_population_age_65_or_older,2014,9.62373276,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+651,Lower North,percent_of_population_without_health_insurance,2019,9.48404047,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+652,Lower North,percent_of_population_without_health_insurance,2014,14.45857168,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+653,Lower North,percent_of_population_with_a_disability,2019,20.90670244,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+654,Lower North,percent_of_population_with_a_disability,2014,19.38907758,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+655,Lower North,percent_of_population_identifying_as_nh_white,2019,16.18542046,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+656,Lower North,percent_of_population_identifying_as_nh_white,2014,14.86344247,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+657,Lower North,percent_of_population_identifying_as_nh_black,2019,61.38776598,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+658,Lower North,percent_of_population_identifying_as_nh_black,2014,63.90670877,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+659,Lower North,percent_of_population_identifying_as_nh_asian_pi,2019,3.71262938,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+660,Lower North,percent_of_population_identifying_as_nh_asian_pi,2014,2.38213949,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+661,Lower North,percent_of_population_identifying_as_nh_multiracial,2019,1.64586202,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+662,Lower North,percent_of_population_identifying_as_nh_multiracial,2014,1.41266412,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+663,Lower North,percent_of_population_identifying_as_hispanic,2019,16.39531784,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+664,Lower North,percent_of_population_identifying_as_hispanic,2014,17.07273835,American Community Survey 5-Year Estimates,Planning district,26043110.90625,23444.1951369887
+665,Lower Northeast,percent_of_population_in_poverty,2019,30.78249263,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+666,Lower Northeast,percent_of_population_in_poverty,2014,29.96385153,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+667,Lower Northeast,percent_of_adult_population_without_bachelors_degree,2019,87.10366179,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+668,Lower Northeast,percent_of_adult_population_without_bachelors_degree,2014,88.5468729,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+669,Lower Northeast,unemployment_rate_in_population_16_and_older,2019,12.68356909,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+670,Lower Northeast,unemployment_rate_in_population_16_and_older,2014,18.72367587,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+671,Lower Northeast,percent_of_population_age_65_or_older,2019,9.30485122,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+672,Lower Northeast,percent_of_population_age_65_or_older,2014,8.14617282,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+673,Lower Northeast,percent_of_population_without_health_insurance,2019,12.19221824,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+674,Lower Northeast,percent_of_population_without_health_insurance,2014,18.37386095,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+675,Lower Northeast,percent_of_population_with_a_disability,2019,18.79545203,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+676,Lower Northeast,percent_of_population_with_a_disability,2014,18.11609525,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+677,Lower Northeast,percent_of_population_identifying_as_nh_white,2019,15.78511408,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+678,Lower Northeast,percent_of_population_identifying_as_nh_white,2014,21.70136799,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+679,Lower Northeast,percent_of_population_identifying_as_nh_black,2019,44.34944272,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+680,Lower Northeast,percent_of_population_identifying_as_nh_black,2014,43.4137682,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+681,Lower Northeast,percent_of_population_identifying_as_nh_asian_pi,2019,7.14108216,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+682,Lower Northeast,percent_of_population_identifying_as_nh_asian_pi,2014,7.58514863,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+683,Lower Northeast,percent_of_population_identifying_as_nh_multiracial,2019,2.2079464,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+684,Lower Northeast,percent_of_population_identifying_as_nh_multiracial,2014,2.25257753,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+685,Lower Northeast,percent_of_population_identifying_as_hispanic,2019,29.59789421,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+686,Lower Northeast,percent_of_population_identifying_as_hispanic,2014,24.51759137,American Community Survey 5-Year Estimates,Planning district,26196630.046875,26173.9995817545
+687,Lower Northwest,percent_of_population_in_poverty,2019,11.46802242,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+688,Lower Northwest,percent_of_population_in_poverty,2014,14.1676985,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+689,Lower Northwest,percent_of_adult_population_without_bachelors_degree,2019,43.18579707,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+690,Lower Northwest,percent_of_adult_population_without_bachelors_degree,2014,51.64906444,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+691,Lower Northwest,unemployment_rate_in_population_16_and_older,2019,4.89770061,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+692,Lower Northwest,unemployment_rate_in_population_16_and_older,2014,7.46390719,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+693,Lower Northwest,percent_of_population_age_65_or_older,2019,13.70361342,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+694,Lower Northwest,percent_of_population_age_65_or_older,2014,12.69665498,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+695,Lower Northwest,percent_of_population_without_health_insurance,2019,4.4015444,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+696,Lower Northwest,percent_of_population_without_health_insurance,2014,8.82993429,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+697,Lower Northwest,percent_of_population_with_a_disability,2019,10.90874847,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+698,Lower Northwest,percent_of_population_with_a_disability,2014,10.30884887,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+699,Lower Northwest,percent_of_population_identifying_as_nh_white,2019,74.60293649,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+700,Lower Northwest,percent_of_population_identifying_as_nh_white,2014,79.70547196,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+701,Lower Northwest,percent_of_population_identifying_as_nh_black,2019,13.72236494,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+702,Lower Northwest,percent_of_population_identifying_as_nh_black,2014,10.47818381,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+703,Lower Northwest,percent_of_population_identifying_as_nh_asian_pi,2019,3.74467926,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+704,Lower Northwest,percent_of_population_identifying_as_nh_asian_pi,2014,3.97292303,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+705,Lower Northwest,percent_of_population_identifying_as_nh_multiracial,2019,3.4634064,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+706,Lower Northwest,percent_of_population_identifying_as_nh_multiracial,2014,1.58766075,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+707,Lower Northwest,percent_of_population_identifying_as_hispanic,2019,4.18909036,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+708,Lower Northwest,percent_of_population_identifying_as_hispanic,2014,3.59014972,American Community Survey 5-Year Estimates,Planning district,41030810.25,35327.1163264975
+709,Lower South,percent_of_population_in_poverty,2019,3.95796848,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+710,Lower South,percent_of_population_in_poverty,2014,5.23763337,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+711,Lower South,percent_of_adult_population_without_bachelors_degree,2019,63.41240876,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+712,Lower South,percent_of_adult_population_without_bachelors_degree,2014,67.4,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+713,Lower South,unemployment_rate_in_population_16_and_older,2019,3.1,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+714,Lower South,unemployment_rate_in_population_16_and_older,2014,9.4,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+715,Lower South,percent_of_population_age_65_or_older,2019,23.91040111,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+716,Lower South,percent_of_population_age_65_or_older,2014,22.7,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+717,Lower South,percent_of_population_without_health_insurance,2019,4.79859895,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+718,Lower South,percent_of_population_without_health_insurance,2014,5.37342386,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+719,Lower South,percent_of_population_with_a_disability,2019,16.37478109,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+720,Lower South,percent_of_population_with_a_disability,2014,12.628516,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+721,Lower South,percent_of_population_identifying_as_nh_white,2019,73.55443653,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+722,Lower South,percent_of_population_identifying_as_nh_white,2014,80.79457364,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+723,Lower South,percent_of_population_identifying_as_nh_black,2019,5.99062337,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+724,Lower South,percent_of_population_identifying_as_nh_black,2014,5.98837209,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+725,Lower South,percent_of_population_identifying_as_nh_asian_pi,2019,7.32766105,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+726,Lower South,percent_of_population_identifying_as_nh_asian_pi,2014,8.50775194,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+727,Lower South,percent_of_population_identifying_as_nh_multiracial,2019,0.17364126,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+728,Lower South,percent_of_population_identifying_as_nh_multiracial,2014,0.50387597,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+729,Lower South,percent_of_population_identifying_as_hispanic,2019,12.95363778,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+730,Lower South,percent_of_population_identifying_as_hispanic,2014,4.20542636,American Community Survey 5-Year Estimates,Planning district,38578453.9804688,33784.834848214
+731,Lower Southwest,percent_of_population_in_poverty,2019,29.15570999,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+732,Lower Southwest,percent_of_population_in_poverty,2014,28.91444862,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+733,Lower Southwest,percent_of_adult_population_without_bachelors_degree,2019,86.78316242,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+734,Lower Southwest,percent_of_adult_population_without_bachelors_degree,2014,86.69949297,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+735,Lower Southwest,unemployment_rate_in_population_16_and_older,2019,11.26199724,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+736,Lower Southwest,unemployment_rate_in_population_16_and_older,2014,17.74219255,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+737,Lower Southwest,percent_of_population_age_65_or_older,2019,11.18047275,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+738,Lower Southwest,percent_of_population_age_65_or_older,2014,9.85987225,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+739,Lower Southwest,percent_of_population_without_health_insurance,2019,8.99134098,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+740,Lower Southwest,percent_of_population_without_health_insurance,2014,19.17563163,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+741,Lower Southwest,percent_of_population_with_a_disability,2019,15.78516265,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+742,Lower Southwest,percent_of_population_with_a_disability,2014,13.37760678,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+743,Lower Southwest,percent_of_population_identifying_as_nh_white,2019,7.73655047,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+744,Lower Southwest,percent_of_population_identifying_as_nh_white,2014,10.52811903,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+745,Lower Southwest,percent_of_population_identifying_as_nh_black,2019,79.01849384,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+746,Lower Southwest,percent_of_population_identifying_as_nh_black,2014,77.55127013,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+747,Lower Southwest,percent_of_population_identifying_as_nh_asian_pi,2019,6.74288654,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+748,Lower Southwest,percent_of_population_identifying_as_nh_asian_pi,2014,7.52043463,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+749,Lower Southwest,percent_of_population_identifying_as_nh_multiracial,2019,1.75118655,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+750,Lower Southwest,percent_of_population_identifying_as_nh_multiracial,2014,1.33865205,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+751,Lower Southwest,percent_of_population_identifying_as_hispanic,2019,3.94192327,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+752,Lower Southwest,percent_of_population_identifying_as_hispanic,2014,2.90245216,American Community Survey 5-Year Estimates,Planning district,44293569.4296875,34459.7515955483
+753,North,percent_of_population_in_poverty,2019,41.09234018,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+754,North,percent_of_population_in_poverty,2014,46.28475551,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+755,North,percent_of_adult_population_without_bachelors_degree,2019,91.10778054,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+756,North,percent_of_adult_population_without_bachelors_degree,2014,94.58525882,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+757,North,unemployment_rate_in_population_16_and_older,2019,14.45592099,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+758,North,unemployment_rate_in_population_16_and_older,2014,24.69045995,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+759,North,percent_of_population_age_65_or_older,2019,10.50635865,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+760,North,percent_of_population_age_65_or_older,2014,8.41642525,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+761,North,percent_of_population_without_health_insurance,2019,10.26181471,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+762,North,percent_of_population_without_health_insurance,2014,17.32768687,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+763,North,percent_of_population_with_a_disability,2019,24.40274667,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+764,North,percent_of_population_with_a_disability,2014,21.48937068,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+765,North,percent_of_population_identifying_as_nh_white,2019,6.16322483,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+766,North,percent_of_population_identifying_as_nh_white,2014,5.81650156,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+767,North,percent_of_population_identifying_as_nh_black,2019,38.25035002,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+768,North,percent_of_population_identifying_as_nh_black,2014,41.34980922,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+769,North,percent_of_population_identifying_as_nh_asian_pi,2019,3.30912379,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+770,North,percent_of_population_identifying_as_nh_asian_pi,2014,2.53089229,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+771,North,percent_of_population_identifying_as_nh_multiracial,2019,1.32714969,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+772,North,percent_of_population_identifying_as_nh_multiracial,2014,1.00535583,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+773,North,percent_of_population_identifying_as_hispanic,2019,50.57971649,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+774,North,percent_of_population_identifying_as_hispanic,2014,48.67994539,American Community Survey 5-Year Estimates,Planning district,37967078.2265625,29849.9992806263
+775,North Delaware,percent_of_population_in_poverty,2019,18.36127608,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+776,North Delaware,percent_of_population_in_poverty,2014,18.57214066,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+777,North Delaware,percent_of_adult_population_without_bachelors_degree,2019,82.22428541,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+778,North Delaware,percent_of_adult_population_without_bachelors_degree,2014,85.14725829,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+779,North Delaware,unemployment_rate_in_population_16_and_older,2019,10.80213017,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+780,North Delaware,unemployment_rate_in_population_16_and_older,2014,16.85188602,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+781,North Delaware,percent_of_population_age_65_or_older,2019,11.99823826,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+782,North Delaware,percent_of_population_age_65_or_older,2014,12.22647699,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+783,North Delaware,percent_of_population_without_health_insurance,2019,8.2023904,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+784,North Delaware,percent_of_population_without_health_insurance,2014,13.06436336,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+785,North Delaware,percent_of_population_with_a_disability,2019,14.75719838,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+786,North Delaware,percent_of_population_with_a_disability,2014,14.43777908,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+787,North Delaware,percent_of_population_identifying_as_nh_white,2019,54.11805676,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+788,North Delaware,percent_of_population_identifying_as_nh_white,2014,64.08041024,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+789,North Delaware,percent_of_population_identifying_as_nh_black,2019,16.05944833,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+790,North Delaware,percent_of_population_identifying_as_nh_black,2014,15.73730932,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+791,North Delaware,percent_of_population_identifying_as_nh_asian_pi,2019,7.32861489,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+792,North Delaware,percent_of_population_identifying_as_nh_asian_pi,2014,4.21335,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+793,North Delaware,percent_of_population_identifying_as_nh_multiracial,2019,2.4961334,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+794,North Delaware,percent_of_population_identifying_as_nh_multiracial,2014,1.69460484,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+795,North Delaware,percent_of_population_identifying_as_hispanic,2019,19.63925393,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+796,North Delaware,percent_of_population_identifying_as_hispanic,2014,13.79707834,American Community Survey 5-Year Estimates,Planning district,42853089.5039062,35525.3465301754
+797,River Wards,percent_of_population_in_poverty,2019,24.0431176,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+798,River Wards,percent_of_population_in_poverty,2014,31.5308329,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+799,River Wards,percent_of_adult_population_without_bachelors_degree,2019,73.4290445,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+800,River Wards,percent_of_adult_population_without_bachelors_degree,2014,80.76419767,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+801,River Wards,unemployment_rate_in_population_16_and_older,2019,8.67300528,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+802,River Wards,unemployment_rate_in_population_16_and_older,2014,19.35412618,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+803,River Wards,percent_of_population_age_65_or_older,2019,9.72084237,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+804,River Wards,percent_of_population_age_65_or_older,2014,9.37519766,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+805,River Wards,percent_of_population_without_health_insurance,2019,8.04818265,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+806,River Wards,percent_of_population_without_health_insurance,2014,16.36909183,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+807,River Wards,percent_of_population_with_a_disability,2019,17.73793683,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+808,River Wards,percent_of_population_with_a_disability,2014,20.29945634,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+809,River Wards,percent_of_population_identifying_as_nh_white,2019,62.69362625,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+810,River Wards,percent_of_population_identifying_as_nh_white,2014,63.19997627,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+811,River Wards,percent_of_population_identifying_as_nh_black,2019,8.98761632,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+812,River Wards,percent_of_population_identifying_as_nh_black,2014,11.30790797,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+813,River Wards,percent_of_population_identifying_as_nh_asian_pi,2019,2.76219128,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+814,River Wards,percent_of_population_identifying_as_nh_asian_pi,2014,3.17594529,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+815,River Wards,percent_of_population_identifying_as_nh_multiracial,2019,1.65675505,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+816,River Wards,percent_of_population_identifying_as_nh_multiracial,2014,1.73112011,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+817,River Wards,percent_of_population_identifying_as_hispanic,2019,23.79906248,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+818,River Wards,percent_of_population_identifying_as_hispanic,2014,20.31952294,American Community Survey 5-Year Estimates,Planning district,33389487.515625,26635.5328497934
+819,South,percent_of_population_in_poverty,2019,20.26180863,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+820,South,percent_of_population_in_poverty,2014,23.50062993,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+821,South,percent_of_adult_population_without_bachelors_degree,2019,69.67957157,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+822,South,percent_of_adult_population_without_bachelors_degree,2014,78.12617825,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+823,South,unemployment_rate_in_population_16_and_older,2019,9.29880116,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+824,South,unemployment_rate_in_population_16_and_older,2014,14.07963538,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+825,South,percent_of_population_age_65_or_older,2019,13.67535969,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+826,South,percent_of_population_age_65_or_older,2014,12.60982877,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+827,South,percent_of_population_without_health_insurance,2019,9.39809062,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+828,South,percent_of_population_without_health_insurance,2014,16.82521331,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+829,South,percent_of_population_with_a_disability,2019,15.60469979,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+830,South,percent_of_population_with_a_disability,2014,15.60537985,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+831,South,percent_of_population_identifying_as_nh_white,2019,48.98573116,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+832,South,percent_of_population_identifying_as_nh_white,2014,47.18906599,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+833,South,percent_of_population_identifying_as_nh_black,2019,21.43000394,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+834,South,percent_of_population_identifying_as_nh_black,2014,26.25388987,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+835,South,percent_of_population_identifying_as_nh_asian_pi,2019,16.25132772,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+836,South,percent_of_population_identifying_as_nh_asian_pi,2014,15.10000438,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+837,South,percent_of_population_identifying_as_nh_multiracial,2019,2.19343529,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+838,South,percent_of_population_identifying_as_nh_multiracial,2014,2.70574313,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+839,South,percent_of_population_identifying_as_hispanic,2019,10.7383996,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+840,South,percent_of_population_identifying_as_hispanic,2014,8.41161775,American Community Survey 5-Year Estimates,Planning district,27648946.0585938,25915.0009676174
+841,University Southwest,percent_of_population_in_poverty,2019,33.51259511,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+842,University Southwest,percent_of_population_in_poverty,2014,40.09637778,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+843,University Southwest,percent_of_adult_population_without_bachelors_degree,2019,60.89749472,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+844,University Southwest,percent_of_adult_population_without_bachelors_degree,2014,66.76413217,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+845,University Southwest,unemployment_rate_in_population_16_and_older,2019,8.0192275,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+846,University Southwest,unemployment_rate_in_population_16_and_older,2014,13.17505381,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+847,University Southwest,percent_of_population_age_65_or_older,2019,9.2321147,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+848,University Southwest,percent_of_population_age_65_or_older,2014,7.60130827,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+849,University Southwest,percent_of_population_without_health_insurance,2019,6.78357061,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+850,University Southwest,percent_of_population_without_health_insurance,2014,12.3383965,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+851,University Southwest,percent_of_population_with_a_disability,2019,12.99047572,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+852,University Southwest,percent_of_population_with_a_disability,2014,10.38317849,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+853,University Southwest,percent_of_population_identifying_as_nh_white,2019,30.55158652,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+854,University Southwest,percent_of_population_identifying_as_nh_white,2014,31.7201223,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+855,University Southwest,percent_of_population_identifying_as_nh_black,2019,49.4654119,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+856,University Southwest,percent_of_population_identifying_as_nh_black,2014,48.84460307,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+857,University Southwest,percent_of_population_identifying_as_nh_asian_pi,2019,11.24482657,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+858,University Southwest,percent_of_population_identifying_as_nh_asian_pi,2014,11.39683042,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+859,University Southwest,percent_of_population_identifying_as_nh_multiracial,2019,2.97102877,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+860,University Southwest,percent_of_population_identifying_as_nh_multiracial,2014,3.08552495,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+861,University Southwest,percent_of_population_identifying_as_hispanic,2019,5.28059716,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+862,University Southwest,percent_of_population_identifying_as_hispanic,2014,4.09291901,American Community Survey 5-Year Estimates,Planning district,20517642.7382812,25957.946325914
+863,Upper Far Northeast,percent_of_population_in_poverty,2019,13.42750022,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+864,Upper Far Northeast,percent_of_population_in_poverty,2014,11.89767628,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+865,Upper Far Northeast,percent_of_adult_population_without_bachelors_degree,2019,65.44830448,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+866,Upper Far Northeast,percent_of_adult_population_without_bachelors_degree,2014,72.69069389,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+867,Upper Far Northeast,unemployment_rate_in_population_16_and_older,2019,6.43092998,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+868,Upper Far Northeast,unemployment_rate_in_population_16_and_older,2014,8.84281326,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+869,Upper Far Northeast,percent_of_population_age_65_or_older,2019,22.2375455,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+870,Upper Far Northeast,percent_of_population_age_65_or_older,2014,21.25818325,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+871,Upper Far Northeast,percent_of_population_without_health_insurance,2019,7.82019348,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+872,Upper Far Northeast,percent_of_population_without_health_insurance,2014,11.51290944,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+873,Upper Far Northeast,percent_of_population_with_a_disability,2019,16.54839831,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+874,Upper Far Northeast,percent_of_population_with_a_disability,2014,16.12793834,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+875,Upper Far Northeast,percent_of_population_identifying_as_nh_white,2019,67.5713717,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+876,Upper Far Northeast,percent_of_population_identifying_as_nh_white,2014,75.33720736,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+877,Upper Far Northeast,percent_of_population_identifying_as_nh_black,2019,6.82296406,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+878,Upper Far Northeast,percent_of_population_identifying_as_nh_black,2014,6.24952586,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+879,Upper Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2019,15.26387625,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+880,Upper Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2014,11.63422294,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+881,Upper Far Northeast,percent_of_population_identifying_as_nh_multiracial,2019,2.63876251,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+882,Upper Far Northeast,percent_of_population_identifying_as_nh_multiracial,2014,0.98317377,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+883,Upper Far Northeast,percent_of_population_identifying_as_hispanic,2019,6.89831665,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+884,Upper Far Northeast,percent_of_population_identifying_as_hispanic,2014,4.91131712,American Community Survey 5-Year Estimates,Planning district,46331643.6328125,37906.7457302146
+885,Upper North,percent_of_population_in_poverty,2019,23.60500946,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+886,Upper North,percent_of_population_in_poverty,2014,24.99008227,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+887,Upper North,percent_of_adult_population_without_bachelors_degree,2019,81.97403176,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+888,Upper North,percent_of_adult_population_without_bachelors_degree,2014,84.6173166,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+889,Upper North,unemployment_rate_in_population_16_and_older,2019,13.33519224,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+890,Upper North,unemployment_rate_in_population_16_and_older,2014,19.70086939,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+891,Upper North,percent_of_population_age_65_or_older,2019,15.48027502,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+892,Upper North,percent_of_population_age_65_or_older,2014,12.50802707,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+893,Upper North,percent_of_population_without_health_insurance,2019,9.08419894,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+894,Upper North,percent_of_population_without_health_insurance,2014,14.66170956,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+895,Upper North,percent_of_population_with_a_disability,2019,18.49115602,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+896,Upper North,percent_of_population_with_a_disability,2014,16.50524022,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+897,Upper North,percent_of_population_identifying_as_nh_white,2019,4.02443095,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+898,Upper North,percent_of_population_identifying_as_nh_white,2014,4.34494153,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+899,Upper North,percent_of_population_identifying_as_nh_black,2019,78.77711768,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+900,Upper North,percent_of_population_identifying_as_nh_black,2014,77.13148376,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+901,Upper North,percent_of_population_identifying_as_nh_asian_pi,2019,5.01501902,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+902,Upper North,percent_of_population_identifying_as_nh_asian_pi,2014,6.92600649,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+903,Upper North,percent_of_population_identifying_as_nh_multiracial,2019,2.43641946,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+904,Upper North,percent_of_population_identifying_as_nh_multiracial,2014,1.26565321,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+905,Upper North,percent_of_population_identifying_as_hispanic,2019,9.45330752,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+906,Upper North,percent_of_population_identifying_as_hispanic,2014,9.67867464,American Community Survey 5-Year Estimates,Planning district,35358639.515625,29542.3900426445
+907,Upper Northwest,percent_of_population_in_poverty,2019,21.76804271,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+908,Upper Northwest,percent_of_population_in_poverty,2014,23.0092526,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+909,Upper Northwest,percent_of_adult_population_without_bachelors_degree,2019,59.3564679,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+910,Upper Northwest,percent_of_adult_population_without_bachelors_degree,2014,63.99555946,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+911,Upper Northwest,unemployment_rate_in_population_16_and_older,2019,8.70100715,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+912,Upper Northwest,unemployment_rate_in_population_16_and_older,2014,14.50413714,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+913,Upper Northwest,percent_of_population_age_65_or_older,2019,17.3615526,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+914,Upper Northwest,percent_of_population_age_65_or_older,2014,15.48553361,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+915,Upper Northwest,percent_of_population_without_health_insurance,2019,5.36722499,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+916,Upper Northwest,percent_of_population_without_health_insurance,2014,10.64660835,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+917,Upper Northwest,percent_of_population_with_a_disability,2019,17.04149807,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+918,Upper Northwest,percent_of_population_with_a_disability,2014,14.42352078,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+919,Upper Northwest,percent_of_population_identifying_as_nh_white,2019,26.39256528,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+920,Upper Northwest,percent_of_population_identifying_as_nh_white,2014,25.59393488,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+921,Upper Northwest,percent_of_population_identifying_as_nh_black,2019,64.44233815,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+922,Upper Northwest,percent_of_population_identifying_as_nh_black,2014,66.38794429,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+923,Upper Northwest,percent_of_population_identifying_as_nh_asian_pi,2019,1.94884006,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+924,Upper Northwest,percent_of_population_identifying_as_nh_asian_pi,2014,1.43243117,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+925,Upper Northwest,percent_of_population_identifying_as_nh_multiracial,2019,3.0261348,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+926,Upper Northwest,percent_of_population_identifying_as_nh_multiracial,2014,2.9475474,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+927,Upper Northwest,percent_of_population_identifying_as_hispanic,2019,3.51161097,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+928,Upper Northwest,percent_of_population_identifying_as_hispanic,2014,3.1292216,American Community Survey 5-Year Estimates,Planning district,45269938.6523438,32725.2887340259
+929,West,percent_of_population_in_poverty,2019,32.83382698,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+930,West,percent_of_population_in_poverty,2014,34.3986232,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+931,West,percent_of_adult_population_without_bachelors_degree,2019,82.95228832,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+932,West,percent_of_adult_population_without_bachelors_degree,2014,87.5176781,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+933,West,unemployment_rate_in_population_16_and_older,2019,12.62510818,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+934,West,unemployment_rate_in_population_16_and_older,2014,20.19643253,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+935,West,percent_of_population_age_65_or_older,2019,13.14469698,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+936,West,percent_of_population_age_65_or_older,2014,13.26151794,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+937,West,percent_of_population_without_health_insurance,2019,8.84637539,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+938,West,percent_of_population_without_health_insurance,2014,16.76538426,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+939,West,percent_of_population_with_a_disability,2019,18.37438252,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+940,West,percent_of_population_with_a_disability,2014,17.38536765,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+941,West,percent_of_population_identifying_as_nh_white,2019,4.01729838,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+942,West,percent_of_population_identifying_as_nh_white,2014,3.05159386,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+943,West,percent_of_population_identifying_as_nh_black,2019,90.23729165,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+944,West,percent_of_population_identifying_as_nh_black,2014,92.11062485,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+945,West,percent_of_population_identifying_as_nh_asian_pi,2019,1.17135236,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+946,West,percent_of_population_identifying_as_nh_asian_pi,2014,0.66787878,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+947,West,percent_of_population_identifying_as_nh_multiracial,2019,1.08675949,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+948,West,percent_of_population_identifying_as_nh_multiracial,2014,1.48376899,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+949,West,percent_of_population_identifying_as_hispanic,2019,2.95643467,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+950,West,percent_of_population_identifying_as_hispanic,2014,2.41660652,American Community Survey 5-Year Estimates,Planning district,20609390.0546875,27025.1814673293
+951,West Park,percent_of_population_in_poverty,2019,27.24823969,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+952,West Park,percent_of_population_in_poverty,2014,27.94876697,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+953,West Park,percent_of_adult_population_without_bachelors_degree,2019,68.27227499,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+954,West Park,percent_of_adult_population_without_bachelors_degree,2014,72.63037821,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+955,West Park,unemployment_rate_in_population_16_and_older,2019,7.71120411,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+956,West Park,unemployment_rate_in_population_16_and_older,2014,13.37012333,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+957,West Park,percent_of_population_age_65_or_older,2019,16.57404526,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+958,West Park,percent_of_population_age_65_or_older,2014,15.68217933,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+959,West Park,percent_of_population_without_health_insurance,2019,5.1017179,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+960,West Park,percent_of_population_without_health_insurance,2014,13.06272216,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+961,West Park,percent_of_population_with_a_disability,2019,18.5375226,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+962,West Park,percent_of_population_with_a_disability,2014,14.75518863,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+963,West Park,percent_of_population_identifying_as_nh_white,2019,14.76459343,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+964,West Park,percent_of_population_identifying_as_nh_white,2014,19.11482876,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+965,West Park,percent_of_population_identifying_as_nh_black,2019,74.97221358,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+966,West Park,percent_of_population_identifying_as_nh_black,2014,70.53412396,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+967,West Park,percent_of_population_identifying_as_nh_asian_pi,2019,3.98346152,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+968,West Park,percent_of_population_identifying_as_nh_asian_pi,2014,4.33792528,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+969,West Park,percent_of_population_identifying_as_nh_multiracial,2019,2.28070955,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+970,West Park,percent_of_population_identifying_as_nh_multiracial,2014,1.93222555,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+971,West Park,percent_of_population_identifying_as_hispanic,2019,3.22767083,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+972,West Park,percent_of_population_identifying_as_hispanic,2014,3.2556986,American Community Survey 5-Year Estimates,Planning district,30292368.40625,39826.1908440144
+973,Central,percent_of_population_identifying_as_nh_white,2010,67.00645426,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+974,Central,percent_of_population_identifying_as_nh_black,2010,15.42362463,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+975,Central,percent_of_population_identifying_as_nh_asian_pi,2010,9.61906225,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+976,Central,percent_of_population_identifying_as_nh_multiracial,2010,2.11385445,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+977,Central,percent_of_population_identifying_as_hispanic,2010,5.43830892,Decennial Census,Planning district,28221347.6523438,28401.8319638964
+978,Central Northeast,percent_of_population_identifying_as_nh_white,2010,62.46901592,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+979,Central Northeast,percent_of_population_identifying_as_nh_black,2010,11.62957095,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+980,Central Northeast,percent_of_population_identifying_as_nh_asian_pi,2010,11.87872128,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+981,Central Northeast,percent_of_population_identifying_as_nh_multiracial,2010,1.78238315,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+982,Central Northeast,percent_of_population_identifying_as_hispanic,2010,11.03672093,Decennial Census,Planning district,36161925.0546875,33483.0495145081
+983,Lower Far Northeast,percent_of_population_identifying_as_nh_white,2010,79.57634347,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+984,Lower Far Northeast,percent_of_population_identifying_as_nh_black,2010,8.15894228,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+985,Lower Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2010,4.17827694,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+986,Lower Far Northeast,percent_of_population_identifying_as_nh_multiracial,2010,1.57947114,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+987,Lower Far Northeast,percent_of_population_identifying_as_hispanic,2010,6.21268126,Decennial Census,Planning district,48752553.8671875,36958.0828776674
+988,Lower North,percent_of_population_identifying_as_nh_white,2010,13.85013028,Decennial Census,Planning district,26043110.90625,23444.1951369887
+989,Lower North,percent_of_population_identifying_as_nh_black,2010,67.03685803,Decennial Census,Planning district,26043110.90625,23444.1951369887
+990,Lower North,percent_of_population_identifying_as_nh_asian_pi,2010,2.0446331,Decennial Census,Planning district,26043110.90625,23444.1951369887
+991,Lower North,percent_of_population_identifying_as_nh_multiracial,2010,1.56762209,Decennial Census,Planning district,26043110.90625,23444.1951369887
+992,Lower North,percent_of_population_identifying_as_hispanic,2010,15.07312768,Decennial Census,Planning district,26043110.90625,23444.1951369887
+993,Lower Northeast,percent_of_population_identifying_as_nh_white,2010,22.59158752,Decennial Census,Planning district,26196630.046875,26173.9995817545
+994,Lower Northeast,percent_of_population_identifying_as_nh_black,2010,43.59785298,Decennial Census,Planning district,26196630.046875,26173.9995817545
+995,Lower Northeast,percent_of_population_identifying_as_nh_asian_pi,2010,7.55746668,Decennial Census,Planning district,26196630.046875,26173.9995817545
+996,Lower Northeast,percent_of_population_identifying_as_nh_multiracial,2010,2.1410328,Decennial Census,Planning district,26196630.046875,26173.9995817545
+997,Lower Northeast,percent_of_population_identifying_as_hispanic,2010,23.15128901,Decennial Census,Planning district,26196630.046875,26173.9995817545
+998,Lower Northwest,percent_of_population_identifying_as_nh_white,2010,82.22405953,Decennial Census,Planning district,41030810.25,35327.1163264975
+999,Lower Northwest,percent_of_population_identifying_as_nh_black,2010,9.25805626,Decennial Census,Planning district,41030810.25,35327.1163264975
+1000,Lower Northwest,percent_of_population_identifying_as_nh_asian_pi,2010,3.30912026,Decennial Census,Planning district,41030810.25,35327.1163264975
+1001,Lower Northwest,percent_of_population_identifying_as_nh_multiracial,2010,1.76381425,Decennial Census,Planning district,41030810.25,35327.1163264975
+1002,Lower Northwest,percent_of_population_identifying_as_hispanic,2010,3.19691333,Decennial Census,Planning district,41030810.25,35327.1163264975
+1003,Lower South,percent_of_population_identifying_as_nh_white,2010,81.37864078,Decennial Census,Planning district,38578453.9804688,33784.834848214
+1004,Lower South,percent_of_population_identifying_as_nh_black,2010,10.23300971,Decennial Census,Planning district,38578453.9804688,33784.834848214
+1005,Lower South,percent_of_population_identifying_as_nh_asian_pi,2010,5.08737864,Decennial Census,Planning district,38578453.9804688,33784.834848214
+1006,Lower South,percent_of_population_identifying_as_nh_multiracial,2010,0.62135922,Decennial Census,Planning district,38578453.9804688,33784.834848214
+1007,Lower South,percent_of_population_identifying_as_hispanic,2010,2.27184466,Decennial Census,Planning district,38578453.9804688,33784.834848214
+1008,Lower Southwest,percent_of_population_identifying_as_nh_white,2010,10.38772942,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+1009,Lower Southwest,percent_of_population_identifying_as_nh_black,2010,76.12840421,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+1010,Lower Southwest,percent_of_population_identifying_as_nh_asian_pi,2010,7.93266377,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+1011,Lower Southwest,percent_of_population_identifying_as_nh_multiracial,2010,1.92558824,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+1012,Lower Southwest,percent_of_population_identifying_as_hispanic,2010,3.12937769,Decennial Census,Planning district,44293569.4296875,34459.7515955483
+1013,North,percent_of_population_identifying_as_nh_white,2010,6.21114408,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+1014,North,percent_of_population_identifying_as_nh_black,2010,42.64376238,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+1015,North,percent_of_population_identifying_as_nh_asian_pi,2010,2.80451799,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+1016,North,percent_of_population_identifying_as_nh_multiracial,2010,1.06783509,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+1017,North,percent_of_population_identifying_as_hispanic,2010,46.94121829,Decennial Census,Planning district,37967078.2265625,29849.9992806263
+1018,North Delaware,percent_of_population_identifying_as_nh_white,2010,64.4135505,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+1019,North Delaware,percent_of_population_identifying_as_nh_black,2010,17.10009838,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+1020,North Delaware,percent_of_population_identifying_as_nh_asian_pi,2010,3.87057666,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+1021,North Delaware,percent_of_population_identifying_as_nh_multiracial,2010,1.75592014,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+1022,North Delaware,percent_of_population_identifying_as_hispanic,2010,12.35603343,Decennial Census,Planning district,42853089.5039062,35525.3465301754
+1023,River Wards,percent_of_population_identifying_as_nh_white,2010,65.08490415,Decennial Census,Planning district,33389487.515625,26635.5328497934
+1024,River Wards,percent_of_population_identifying_as_nh_black,2010,10.06292981,Decennial Census,Planning district,33389487.515625,26635.5328497934
+1025,River Wards,percent_of_population_identifying_as_nh_asian_pi,2010,2.45732891,Decennial Census,Planning district,33389487.515625,26635.5328497934
+1026,River Wards,percent_of_population_identifying_as_nh_multiracial,2010,1.64113945,Decennial Census,Planning district,33389487.515625,26635.5328497934
+1027,River Wards,percent_of_population_identifying_as_hispanic,2010,20.49234184,Decennial Census,Planning district,33389487.515625,26635.5328497934
+1028,South,percent_of_population_identifying_as_nh_white,2010,46.70589298,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+1029,South,percent_of_population_identifying_as_nh_black,2010,28.22036959,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+1030,South,percent_of_population_identifying_as_nh_asian_pi,2010,14.37353278,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+1031,South,percent_of_population_identifying_as_nh_multiracial,2010,1.881057,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+1032,South,percent_of_population_identifying_as_hispanic,2010,8.50764462,Decennial Census,Planning district,27648946.0585938,25915.0009676174
+1033,University Southwest,percent_of_population_identifying_as_nh_white,2010,29.90727375,Decennial Census,Planning district,20517642.7382812,25957.946325914
+1034,University Southwest,percent_of_population_identifying_as_nh_black,2010,51.70038901,Decennial Census,Planning district,20517642.7382812,25957.946325914
+1035,University Southwest,percent_of_population_identifying_as_nh_asian_pi,2010,11.57854819,Decennial Census,Planning district,20517642.7382812,25957.946325914
+1036,University Southwest,percent_of_population_identifying_as_nh_multiracial,2010,2.63254471,Decennial Census,Planning district,20517642.7382812,25957.946325914
+1037,University Southwest,percent_of_population_identifying_as_hispanic,2010,3.64666161,Decennial Census,Planning district,20517642.7382812,25957.946325914
+1038,Upper Far Northeast,percent_of_population_identifying_as_nh_white,2010,75.27062533,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+1039,Upper Far Northeast,percent_of_population_identifying_as_nh_black,2010,5.82688987,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+1040,Upper Far Northeast,percent_of_population_identifying_as_nh_asian_pi,2010,11.65077697,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+1041,Upper Far Northeast,percent_of_population_identifying_as_nh_multiracial,2010,1.79265821,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+1042,Upper Far Northeast,percent_of_population_identifying_as_hispanic,2010,4.98761354,Decennial Census,Planning district,46331643.6328125,37906.7457302146
+1043,Upper North,percent_of_population_identifying_as_nh_white,2010,4.58439822,Decennial Census,Planning district,35358639.515625,29542.3900426445
+1044,Upper North,percent_of_population_identifying_as_nh_black,2010,78.52487516,Decennial Census,Planning district,35358639.515625,29542.3900426445
+1045,Upper North,percent_of_population_identifying_as_nh_asian_pi,2010,5.91906137,Decennial Census,Planning district,35358639.515625,29542.3900426445
+1046,Upper North,percent_of_population_identifying_as_nh_multiracial,2010,1.78832395,Decennial Census,Planning district,35358639.515625,29542.3900426445
+1047,Upper North,percent_of_population_identifying_as_hispanic,2010,8.7179061,Decennial Census,Planning district,35358639.515625,29542.3900426445
+1048,Upper Northwest,percent_of_population_identifying_as_nh_white,2010,24.33572679,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+1049,Upper Northwest,percent_of_population_identifying_as_nh_black,2010,68.25355787,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+1050,Upper Northwest,percent_of_population_identifying_as_nh_asian_pi,2010,1.28095143,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+1051,Upper Northwest,percent_of_population_identifying_as_nh_multiracial,2010,2.43615809,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+1052,Upper Northwest,percent_of_population_identifying_as_hispanic,2010,3.18945154,Decennial Census,Planning district,45269938.6523438,32725.2887340259
+1053,West,percent_of_population_identifying_as_nh_white,2010,2.89089567,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+1054,West,percent_of_population_identifying_as_nh_black,2010,91.76274588,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+1055,West,percent_of_population_identifying_as_nh_asian_pi,2010,0.7809394,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+1056,West,percent_of_population_identifying_as_nh_multiracial,2010,1.71712008,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+1057,West,percent_of_population_identifying_as_hispanic,2010,2.26330437,Decennial Census,Planning district,20609390.0546875,27025.1814673293
+1058,West Park,percent_of_population_identifying_as_nh_white,2010,18.58747181,Decennial Census,Planning district,30292368.40625,39826.1908440144
+1059,West Park,percent_of_population_identifying_as_nh_black,2010,72.85175128,Decennial Census,Planning district,30292368.40625,39826.1908440144
+1060,West Park,percent_of_population_identifying_as_nh_asian_pi,2010,3.30694528,Decennial Census,Planning district,30292368.40625,39826.1908440144
+1061,West Park,percent_of_population_identifying_as_nh_multiracial,2010,2.08266213,Decennial Census,Planning district,30292368.40625,39826.1908440144
+1062,West Park,percent_of_population_identifying_as_hispanic,2010,2.63266903,Decennial Census,Planning district,30292368.40625,39826.1908440144
+1063,Central,percent_of_population_reporting_no_checkup_in_past_year,2019,23.0900864,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,28221347.6523438,28401.8319638964
+1064,Central Northeast,percent_of_population_reporting_no_checkup_in_past_year,2019,21.23811361,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,36161925.0546875,33483.0495145081
+1065,Lower Far Northeast,percent_of_population_reporting_no_checkup_in_past_year,2019,21.40492621,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,48752553.8671875,36958.0828776674
+1066,Lower North,percent_of_population_reporting_no_checkup_in_past_year,2019,19.81788266,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,26043110.90625,23444.1951369887
+1067,Lower Northeast,percent_of_population_reporting_no_checkup_in_past_year,2019,21.8179733,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,26196630.046875,26173.9995817545
+1068,Lower Northwest,percent_of_population_reporting_no_checkup_in_past_year,2019,23.230538,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,41030810.25,35327.1163264975
+1069,Lower South,percent_of_population_reporting_no_checkup_in_past_year,2019,20.2,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,38578453.9804688,33784.834848214
+1070,Lower Southwest,percent_of_population_reporting_no_checkup_in_past_year,2019,18.38188989,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,44293569.4296875,34459.7515955483
+1071,North,percent_of_population_reporting_no_checkup_in_past_year,2019,22.30060864,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,37967078.2265625,29849.9992806263
+1072,North Delaware,percent_of_population_reporting_no_checkup_in_past_year,2019,23.17179199,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,42853089.5039062,35525.3465301754
+1073,River Wards,percent_of_population_reporting_no_checkup_in_past_year,2019,24.37290952,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,33389487.515625,26635.5328497934
+1074,South,percent_of_population_reporting_no_checkup_in_past_year,2019,21.44264667,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,27648946.0585938,25915.0009676174
+1075,University Southwest,percent_of_population_reporting_no_checkup_in_past_year,2019,21.68263768,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,20517642.7382812,25957.946325914
+1076,Upper Far Northeast,percent_of_population_reporting_no_checkup_in_past_year,2019,19.76782824,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,46331643.6328125,37906.7457302146
+1077,Upper North,percent_of_population_reporting_no_checkup_in_past_year,2019,16.77303385,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,35358639.515625,29542.3900426445
+1078,Upper Northwest,percent_of_population_reporting_no_checkup_in_past_year,2019,16.61079877,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,45269938.6523438,32725.2887340259
+1079,West,percent_of_population_reporting_no_checkup_in_past_year,2019,15.55155336,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,20609390.0546875,27025.1814673293
+1080,West Park,percent_of_population_reporting_no_checkup_in_past_year,2019,17.0568956,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,30292368.40625,39826.1908440144
+1081,Central,percent_of_population_reporting_no_checkup_in_past_year,2020,27.61800362,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,28221347.6523438,28401.8319638964
+1082,Central Northeast,percent_of_population_reporting_no_checkup_in_past_year,2020,24.54674571,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,36161925.0546875,33483.0495145081
+1083,Lower Far Northeast,percent_of_population_reporting_no_checkup_in_past_year,2020,25.23467542,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,48752553.8671875,36958.0828776674
+1084,Lower North,percent_of_population_reporting_no_checkup_in_past_year,2020,21.36746869,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,26043110.90625,23444.1951369887
+1085,Lower Northeast,percent_of_population_reporting_no_checkup_in_past_year,2020,24.07016123,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,26196630.046875,26173.9995817545
+1086,Lower Northwest,percent_of_population_reporting_no_checkup_in_past_year,2020,27.40838205,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,41030810.25,35327.1163264975
+1087,Lower South,percent_of_population_reporting_no_checkup_in_past_year,2020,24.3,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,38578453.9804688,33784.834848214
+1088,Lower Southwest,percent_of_population_reporting_no_checkup_in_past_year,2020,20.63966308,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,44293569.4296875,34459.7515955483
+1089,North,percent_of_population_reporting_no_checkup_in_past_year,2020,23.77434367,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,37967078.2265625,29849.9992806263
+1090,North Delaware,percent_of_population_reporting_no_checkup_in_past_year,2020,25.97459232,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,42853089.5039062,35525.3465301754
+1091,River Wards,percent_of_population_reporting_no_checkup_in_past_year,2020,27.24237907,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,33389487.515625,26635.5328497934
+1092,South,percent_of_population_reporting_no_checkup_in_past_year,2020,24.53500779,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,27648946.0585938,25915.0009676174
+1093,University Southwest,percent_of_population_reporting_no_checkup_in_past_year,2020,23.90647493,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,20517642.7382812,25957.946325914
+1094,Upper Far Northeast,percent_of_population_reporting_no_checkup_in_past_year,2020,23.47193754,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,46331643.6328125,37906.7457302146
+1095,Upper North,percent_of_population_reporting_no_checkup_in_past_year,2020,19.25866007,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,35358639.515625,29542.3900426445
+1096,Upper Northwest,percent_of_population_reporting_no_checkup_in_past_year,2020,19.36521218,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,45269938.6523438,32725.2887340259
+1097,West,percent_of_population_reporting_no_checkup_in_past_year,2020,17.48984211,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,20609390.0546875,27025.1814673293
+1098,West Park,percent_of_population_reporting_no_checkup_in_past_year,2020,19.56441954,Behavioral Risk Factor Surveillance System PLACES Small Area Estimates,Planning district,30292368.40625,39826.1908440144
